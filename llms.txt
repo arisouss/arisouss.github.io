@@ -1,0 +1,25 @@
+# itsarisouss
+
+> Ari's personal site. Ari builds with Claude and shares what he learns, for beginners. Everything here is free and needs no sign-up. This is a personal site. It is not made by Anthropic.
+
+## Main pages
+
+- [Home](https://arisouss.github.io/): who Ari is and the doors to everything else.
+- [Claude setup kit](https://arisouss.github.io/claude-setup-kit/Claude-Cowork-Setup.html): set Claude up once, one small step at a time, so it knows who you are and how you work.
+- [AI Bootcamp: the basics](https://arisouss.github.io/claude-setup-kit/AI-Bootcamp.html): short lessons for people who are new to Claude.
+- [AI Bootcamp: skills and agents](https://arisouss.github.io/claude-setup-kit/AI-Bootcamp-Advanced.html): what skills and agents are and how to use them.
+- [Tips and tricks](https://arisouss.github.io/claude-setup-kit/Tips-and-Tricks.html): small habits that make Claude more useful.
+- [Claude Code starter](https://arisouss.github.io/claude-setup-kit/Claude-Code.html): first steps with Claude Code.
+
+## Free skills
+
+- [edit-like-a-pro](https://github.com/arisouss/edit-like-a-pro): a Claude Code skill that edits a raw talking video into a short.
+
+## Elsewhere
+
+- [Instagram @itsarisouss](https://www.instagram.com/itsarisouss/): short posts and videos about Claude for beginners.
+
+## Good to know
+
+- The kit and the skills are free. Claude Code and working with files need a paid Claude plan.
+- Contact: itsarisouss@gmail.com

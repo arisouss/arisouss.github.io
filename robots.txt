@@ -1,0 +1,5 @@
+# Everyone may read this site: search engines and AI tools.
+User-agent: *
+Allow: /
+
+Sitemap: https://arisouss.github.io/sitemap.xml

@@ -11,6 +11,11 @@
 - [Tips and tricks](https://arisouss.github.io/claude-setup-kit/Tips-and-Tricks.html): small habits that make Claude more useful.
 - [Claude Code starter](https://arisouss.github.io/claude-setup-kit/Claude-Code.html): first steps with Claude Code.
 
+## Blog
+
+- [Blog](https://arisouss.github.io/blog/): what Ari builds with Claude and how.
+- [Hi, I'm Ari. I'm learning Claude in public, and you can copy my setup.](https://arisouss.github.io/blog/hi-im-ari/): Who Ari is, why he started this site, and where a Claude beginner should start. The guides are free with no sign-up. Working with files and Claude Code needs a paid Claude plan.
+
 ## Free skills
 
 - [edit-like-a-pro](https://github.com/arisouss/edit-like-a-pro): a Claude Code skill that edits a raw talking video into a short.

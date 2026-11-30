@@ -73,7 +73,7 @@ h1 em{font-style:normal;color:var(--acc)}
 .door.main{padding:26px 22px}
 .door.main h3{font-size:1.45rem}
 @media (min-width:900px){
-  .doors{grid-template-columns:repeat(3,1fr)}
+  .doors{grid-template-columns:repeat(2,1fr)}
   .door.main{grid-column:1 / -1;padding:32px 30px}
   .door:not(.main){flex-direction:column}
   .door:not(.main) .go{display:none}
@@ -87,7 +87,7 @@ footer{margin:64px 0 0;padding:26px 0 44px;border-top:1px solid var(--bd);font-s
 
   <header class="bar">
     <a class="brand" href="./">itsarisouss</a>
-    <a class="ig" href="https://www.instagram.com/itsarisouss/" target="_blank" rel="noopener">Instagram</a>
+    <nav style="display:flex;gap:8px;align-items:center"><a href="blog/" style="font-weight:600;font-size:.9rem;color:var(--ink);text-decoration:none;padding:8px 10px">Blog</a><a class="ig" href="https://www.instagram.com/itsarisouss/" target="_blank" rel="noopener">Instagram</a></nav>
   </header>
 
   <main>
@@ -118,6 +118,11 @@ footer{margin:64px 0 0;padding:26px 0 44px;border-top:1px solid var(--bd);font-s
       <a class="door" href="https://github.com/arisouss/edit-like-a-pro" target="_blank" rel="noopener">
         <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></span>
         <span class="tx"><span class="tag">Free skill</span><h3>edit-like-a-pro</h3><p>A Claude Code skill that edits a raw talking video into a short. Free on GitHub.</p></span>
+        <span class="go" aria-hidden="true">→</span>
+      </a>
+      <a class="door" href="blog/" data-door="blog">
+        <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11l3 3v13H5zM9 9h6M9 13h6M9 17h4"/></svg></span>
+        <span class="tx"><span class="tag">Read</span><h3>Blog</h3><p>Who I am, what I build with Claude, and how I do it.</p></span>
         <span class="go" aria-hidden="true">→</span>
       </a>
       <a class="door" href="https://www.instagram.com/itsarisouss/" target="_blank" rel="noopener">

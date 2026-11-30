@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hi, I&#x27;m Ari. I&#x27;m learning Claude in public, and you can copy my setup.</title>
+<link rel="canonical" href="https://arisouss.github.io/blog/hi-im-ari/">
+<meta name="description" content="Who Ari is, why he started this site, and where a Claude beginner should start. The guides are free with no sign-up. Working with files and Claude Code needs a paid Claude plan.">
+<meta property="og:title" content="Hi, I&#x27;m Ari. I&#x27;m learning Claude in public, and you can copy my setup.">
+<meta property="og:description" content="Who Ari is, why he started this site, and where a Claude beginner should start. The guides are free with no sign-up. Working with files and Claude Code needs a paid Claude plan.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://arisouss.github.io/blog/hi-im-ari/">
+<meta property="og:image" content="https://arisouss.github.io/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="application/rss+xml" title="itsarisouss blog" href="https://arisouss.github.io/blog/feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Hi, I'm Ari. I'm learning Claude in public, and you can copy my setup.", "description": "Who Ari is, why he started this site, and where a Claude beginner should start. The guides are free with no sign-up. Working with files and Claude Code needs a paid Claude plan.", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "url": "https://arisouss.github.io/blog/hi-im-ari/", "mainEntityOfPage": "https://arisouss.github.io/blog/hi-im-ari/", "inLanguage": "en", "wordCount": 418, "image": "https://arisouss.github.io/assets/og.jpg", "author": {"@type": "Person", "name": "Ari", "alternateName": "itsarisouss", "url": "https://arisouss.github.io/"}, "publisher": {"@type": "Person", "name": "Ari", "alternateName": "itsarisouss", "url": "https://arisouss.github.io/"}, "isPartOf": {"@type": "Blog", "name": "itsarisouss blog", "url": "https://arisouss.github.io/blog/"}}</script>
+<meta name="theme-color" content="#f8e9da">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23e5262b'/%3E%3C/svg%3E">
+<style>
+/* Same look as the Claude setup kit: warm paper, white cards, soft shadows.
+   Red is used twice only: one headline phrase and the one main button. */
+:root{--acc:#e5262b;--acc-ink:#b3151a;--wash:#f8e9da;--paper:#f4f1ea;--card:#fff;--bd:#e8e2d5;--ink:#2e2b25;--text:#4a463e;--mut:#8c8576;--soft:#f1ede4;
+  --lift:0 1px 2px rgba(40,30,10,.05),0 10px 24px rgba(40,30,10,.07);
+  --lift2:0 2px 4px rgba(40,30,10,.05),0 28px 64px rgba(40,30,10,.13);
+  --font:"Segoe UI",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;color:var(--text);font:18px/1.6 var(--font);-webkit-font-smoothing:antialiased;background-color:var(--paper);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .32  0 0 0 0 .27  0 0 0 0 .2  0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),linear-gradient(180deg,var(--wash) 0,var(--paper) 100%);
+  background-repeat:repeat,no-repeat;background-size:180px 180px,100% 640px}
+a{color:inherit}
+h1,h2,h3{color:var(--ink);margin:0;letter-spacing:-.02em}
+p{margin:0}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:8px}
+
+/* top bar */
+.bar{display:flex;align-items:center;justify-content:space-between;padding:16px 0 0}
+.brand{font-weight:800;font-size:1rem;color:var(--ink);text-decoration:none;padding:8px 0}
+.bar .ig{font-weight:600;font-size:.9rem;color:var(--ink);text-decoration:none;border:1px solid #cfc8b8;border-radius:999px;padding:8px 16px;background:rgba(255,255,255,.6)}
+.bar .ig:hover{background:#fff}
+
+
+.bar nav{display:flex;gap:8px;align-items:center}
+.bar .nl{font-weight:600;font-size:.9rem;color:var(--ink);text-decoration:none;padding:8px 10px}
+.bar .nl:hover{text-decoration:underline}
+.post{max-width:680px;margin:0 auto;padding:44px 0 0}
+.kicker{font:700 .74rem var(--font);letter-spacing:.16em;text-transform:uppercase;color:var(--mut);margin-bottom:14px}
+.post h1{font-size:clamp(1.9rem,6.4vw,2.7rem);line-height:1.12;font-weight:800;letter-spacing:-.03em}
+.post .by{color:var(--mut);font-size:.92rem;margin:16px 0 30px}
+.post h2{font-size:1.38rem;font-weight:800;margin:38px 0 10px}
+.post p{margin:0 0 16px}
+.post ul{margin:0 0 16px;padding-left:1.2em}
+.post li{margin:0 0 8px}
+.post a{color:var(--ink);text-decoration:underline;text-decoration-color:#cfc8b8;text-underline-offset:3px}
+.post a:hover{text-decoration-color:var(--ink)}
+.next{display:block;background:var(--card);border:1px solid var(--bd);border-radius:20px;padding:24px;margin:40px 0 0;box-shadow:var(--lift);text-decoration:none}
+.next b{display:block;color:var(--ink);font-size:1.2rem}
+.next span{display:block;margin-top:4px}
+.btn{display:inline-flex;align-items:center;gap:10px;font:700 1rem var(--font);color:#fff!important;text-decoration:none!important;background:var(--acc);
+  box-shadow:0 3px 0 var(--acc-ink);border-radius:14px;padding:13px 22px;margin-top:16px}
+.btn:hover{background:var(--acc-ink)}
+.list{max-width:680px;margin:0 auto;padding:44px 0 0}
+.list h1{font-size:clamp(2rem,7vw,2.9rem);line-height:1.08;font-weight:800;letter-spacing:-.03em}
+.list .lede{font-size:1.1rem;margin:14px 0 30px}
+.item{display:block;background:var(--card);border:1px solid var(--bd);border-radius:20px;padding:24px;margin:0 0 16px;box-shadow:var(--lift);text-decoration:none}
+.item:hover{box-shadow:var(--lift2)}
+.item time{font:700 .7rem var(--font);letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+.item h2{font-size:1.3rem;line-height:1.25;font-weight:800;margin:4px 0 6px}
+footer{margin:64px 0 0;padding:26px 0 44px;border-top:1px solid var(--bd);font-size:.88rem;color:var(--mut)}
+</style></head>
+<body>
+<div class="wrap">
+  <header class="bar">
+    <a class="brand" href="https://arisouss.github.io/">itsarisouss</a>
+    <nav><a class="nl" href="https://arisouss.github.io/blog/">Blog</a><a class="nl" href="https://arisouss.github.io/claude-setup-kit/">Setup kit</a><a class="ig" href="https://www.instagram.com/itsarisouss/" target="_blank" rel="noopener">Instagram</a></nav>
+  </header>
+  <main>
+    <article class="post">
+      <p class="kicker">Blog</p>
+      <h1>Hi, I'm Ari. I'm learning Claude in public, and you can copy my setup.</h1>
+      <p class="by">By Ari · <time datetime="2026-11-30">30 November 2026</time></p>
+<p>I got tired of explaining myself to Claude every single morning. Who I am, how I work, how I like my answers, same speech, every new chat, like a bad first date I kept repeating. So I wrote it down once, in one folder, and now Claude reads that first and just knows.</p>
+<p>That one small fix is why this site exists. It became the <a href="https://arisouss.github.io/claude-setup-kit/">Claude setup kit</a>, and it's the first thing I'd send to any beginner.</p>
+<h2>So, who am I</h2>
+<p>I have a regular office job, and I'm a simple, average person doing some really cool things with AI. I'm not hyper-smart and I don't pretend to be.</p>
+<p>How I learn is not fancy. I ask Claude. Then I ask it to explain it like I'm five. Then, when I find something I like, I ask again and again until it clicks and I can use it for real work.</p>
+<p>If I can do it, you can do it too.</p>
+<h2>What I'm trying to do here</h2>
+<p>I want to share what I actually build, the real things I make to get my own work done faster and better, and show you how I made them so you can copy the parts you like. I also want this to be a friendly place to start, because someone made this world feel welcoming for me when I was new and I'd like to pass that on. We're all new at this.</p>
+<p>And I'm learning with you. I don't know everything, and I'll say so when I don't.</p>
+<h2>What you can use today</h2>
+<ul><li><a href="https://arisouss.github.io/claude-setup-kit/">Claude setup kit</a>: set Claude up once, one small step at a time, so you never explain yourself again.</li><li><a href="https://arisouss.github.io/claude-setup-kit/AI-Bootcamp.html">AI Bootcamp</a>: short lessons on how Claude really works.</li><li><a href="https://arisouss.github.io/claude-setup-kit/Tips-and-Tricks.html">Tips and tricks</a>: small habits, with prompts you can copy.</li><li><a href="https://arisouss.github.io/claude-setup-kit/Claude-Code.html">Claude Code starter</a>: your first steps with Claude Code, no terminal.</li><li><a href="https://github.com/arisouss/edit-like-a-pro" target="_blank" rel="noopener">edit-like-a-pro</a>: my skill that turns a raw talking video into a short.</li></ul>
+<p>The guides are free and need no sign-up. One honest note: working with files and Claude Code needs a paid Claude plan.</p>
+<h2>Where to start</h2>
+<p>Start with the <a href="https://arisouss.github.io/claude-setup-kit/">setup kit</a>. Do part 1 today.</p>
+<p>Then come say hi on <a href="https://www.instagram.com/itsarisouss/" target="_blank" rel="noopener">Instagram</a>, where I post short videos of what I build. For now you'll see my screen more than my face. Give the kit a try and send me a message there to tell me how it went.</p>
+<p>This is my own site. It is not made by Anthropic.</p>
+      <div class="next"><b>New to Claude? Start here.</b><span>Set Claude up once, one small step at a time. Free, no sign-up.</span>
+        <a class="btn" href="https://arisouss.github.io/claude-setup-kit/">Open the Claude setup kit</a></div>
+    </article>
+  </main>
+  <footer>Made by Ari, with Claude. This is my own site. It is not made by Anthropic.</footer>
+</div>
+</body></html>

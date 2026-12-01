@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>reel-kit: free video editing inside Claude Code | Ari</title>
+<link rel="canonical" href="https://arisouss.github.io/reel-kit/">
+<meta name="description" content="reel-kit: free video editing inside Claude Code. Drop in a raw phone video, type /edit-reel and get a finished reel. 34 commands, Mac only for now.">
+<meta property="og:title" content="reel-kit: free video editing inside Claude Code">
+<meta property="og:description" content="Type /edit-reel and get a finished reel. Or add one effect, like /orbit. Free, on GitHub.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://arisouss.github.io/reel-kit/">
+<meta property="og:image" content="https://arisouss.github.io/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "reel-kit", "description": "reel-kit: free video editing inside Claude Code. Drop in a raw phone video, type /edit-reel and get a finished reel. 34 commands, Mac only for now.", "url": "https://arisouss.github.io/reel-kit/", "codeRepository": "https://github.com/arisouss/reel-kit", "license": "https://opensource.org/licenses/MIT", "runtimePlatform": "Claude Code on macOS", "isAccessibleForFree": true, "inLanguage": "en", "author": {"@type": "Person", "name": "Ari", "alternateName": "itsarisouss", "url": "https://arisouss.github.io/"}}</script>
+<meta name="theme-color" content="#f8e9da">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23e5262b'/%3E%3C/svg%3E">
+<style>
+/* Same look as the Claude setup kit: warm paper, white cards, soft shadows.
+   Red is used twice only: one headline phrase and the one main button. */
+:root{--acc:#e5262b;--acc-ink:#b3151a;--wash:#f8e9da;--paper:#f4f1ea;--card:#fff;--bd:#e8e2d5;--ink:#2e2b25;--text:#4a463e;--mut:#8c8576;--soft:#f1ede4;
+  --lift:0 1px 2px rgba(40,30,10,.05),0 10px 24px rgba(40,30,10,.07);
+  --lift2:0 2px 4px rgba(40,30,10,.05),0 28px 64px rgba(40,30,10,.13);
+  --font:"Segoe UI",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;color:var(--text);font:18px/1.6 var(--font);-webkit-font-smoothing:antialiased;background-color:var(--paper);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .32  0 0 0 0 .27  0 0 0 0 .2  0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),linear-gradient(180deg,var(--wash) 0,var(--paper) 100%);
+  background-repeat:repeat,no-repeat;background-size:180px 180px,100% 640px}
+a{color:inherit}
+h1,h2,h3{color:var(--ink);margin:0;letter-spacing:-.02em}
+p{margin:0}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:8px}
+
+/* top bar */
+.bar{display:flex;align-items:center;justify-content:space-between;padding:16px 0 0}
+.brand{font-weight:800;font-size:1rem;color:var(--ink);text-decoration:none;padding:8px 0}
+.bar .ig{font-weight:600;font-size:.9rem;color:var(--ink);text-decoration:none;border:1px solid #cfc8b8;border-radius:999px;padding:8px 16px;background:rgba(255,255,255,.6)}
+.bar .ig:hover{background:#fff}
+
+
+.bar nav{display:flex;gap:8px;align-items:center}
+.bar .nl{font-weight:600;font-size:.9rem;color:var(--ink);text-decoration:none;padding:8px 10px}
+.bar .nl:hover{text-decoration:underline}
+.back{font-weight:600;font-size:.9rem;color:var(--ink);text-decoration:none;padding:8px 0}
+.back:hover{text-decoration:underline}
+.pg{max-width:760px;margin:0 auto;padding:40px 0 0}
+.kicker{font:700 .74rem var(--font);letter-spacing:.16em;text-transform:uppercase;color:var(--mut);margin-bottom:14px}
+h1{font-size:clamp(2.1rem,8vw,3.2rem);line-height:1.06;font-weight:800;letter-spacing:-.03em}
+h1 em{font-style:normal;color:var(--acc)}
+.lede{font-size:1.14rem;line-height:1.55;margin:18px 0 26px}
+.btn{display:inline-flex;align-items:center;gap:10px;font:700 1.02rem var(--font);color:#fff;text-decoration:none;background:var(--acc);
+  box-shadow:0 3px 0 var(--acc-ink);border-radius:14px;padding:15px 24px}
+.btn:hover{background:var(--acc-ink)}
+.small{font-size:.9rem;color:var(--mut);margin-top:12px}
+h2{font-size:1.5rem;font-weight:800;margin:54px 0 14px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:20px;padding:22px;box-shadow:var(--lift);margin:0 0 16px}
+.card h3{font-size:1.14rem;font-weight:800}
+.card p{font-size:.98rem;margin-top:4px}
+.paste{display:flex;gap:12px;align-items:stretch;flex-wrap:wrap;margin-top:14px}
+.paste code{flex:1 1 260px;display:block;background:var(--soft);border-radius:12px;padding:14px 16px;font:500 .92rem/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--ink);overflow-wrap:anywhere}
+.copy{flex:none;font:700 .95rem var(--font);color:var(--ink);background:#fff;border:1px solid #cfc8b8;border-radius:12px;padding:12px 18px;cursor:pointer}
+.copy:hover{background:var(--soft)}
+ol.how{margin:14px 0 0;padding-left:1.25em}
+ol.how li{margin:0 0 6px}
+.cmds{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.cmds code,.row code,.eg code{background:var(--soft);border-radius:8px;padding:5px 10px;font:600 .9rem ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--ink);white-space:nowrap}
+.row{display:grid;gap:6px;padding:12px 0;border-top:1px solid var(--bd)}
+.row:first-of-type{border-top:0;margin-top:8px}
+.row code{justify-self:start}
+@media (min-width:640px){.row{grid-template-columns:150px 1fr;gap:16px;align-items:baseline}}
+.eg{margin-top:6px;line-height:2.1}
+ul.know{margin:0;padding-left:1.2em}
+ul.know li{margin:0 0 8px}
+.demo{border:1px dashed #cfc8b8;border-radius:20px;padding:22px;color:var(--mut);background:rgba(255,255,255,.45)}
+.card a,.know a{color:var(--ink);text-decoration:underline;text-decoration-color:#cfc8b8;text-underline-offset:3px}
+footer{margin:64px 0 0;padding:26px 0 44px;border-top:1px solid var(--bd);font-size:.88rem;color:var(--mut)}
+</style></head>
+<body>
+<div class="wrap">
+  <header class="bar">
+    <a class="back" href="https://arisouss.github.io/">&larr; Home</a>
+    <nav><a class="nl" href="https://arisouss.github.io/blog/">Blog</a><a class="nl" href="https://arisouss.github.io/claude-setup-kit/">Setup kit</a><a class="ig" href="https://www.instagram.com/itsarisouss/" target="_blank" rel="noopener">Instagram</a></nav>
+  </header>
+  <main class="pg">
+    <p class="kicker">Free skill pack · Claude Code</p>
+    <h1>Free video editing, <em>inside Claude Code.</em></h1>
+    <p class="lede">Drop in a raw phone video and type <strong>/edit-reel</strong>. You get a finished reel: tight cut, captions, cards that act out your words, effects around you and sound design. Or add one effect at a time, like <strong>/orbit</strong>.</p>
+    <a class="btn" href="https://github.com/arisouss/reel-kit" target="_blank" rel="noopener">Get reel-kit on GitHub <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <p class="small">Free, no account. It runs on your computer. Claude Code itself needs a paid Claude plan.</p>
+
+    <h2>Install it (Mac)</h2>
+    <div class="card">
+      <h3>Open Claude Code and paste this line</h3>
+      <div class="paste"><code id="line">Install reel-kit: clone https://github.com/arisouss/reel-kit into ~/.claude/skills/reel-kit and run its install.sh</code><button class="copy" id="copy" type="button">Copy</button></div>
+      <ol class="how">
+        <li>Claude does the rest. The first time takes about 5 to 8 minutes and about 2 GB.</li>
+        <li>Restart Claude Code.</li>
+        <li>Drag your video into Claude Code and type a command.</li>
+      </ol>
+    </div>
+
+    <h2>See it work</h2>
+    <div class="demo">Demo clips are coming soon. Until then, the short videos are on <a href="https://www.instagram.com/itsarisouss/" target="_blank" rel="noopener" style="color:var(--ink)">Instagram @itsarisouss</a>.</div>
+
+    <h2>The 34 commands</h2>
+      <div class="card"><h3>Start here</h3><p>The whole job, from the words to the finished reel.</p><div class="row"><code>/reel-script</code><span>Claude writes what to say, line by line, with the effect for each line. Then you film it.</span></div><div class="row"><code>/edit-reel</code><span>The whole edit. Claude picks the cuts, cards, effects and sounds, shows you a preview, then renders.</span></div></div>
+      <div class="card"><h3>One effect around you</h3><p>Add a single effect to a clip.</p><div class="cmds"><code>/orbit</code><code>/carousel-spin</code><code>/spotlight</code><code>/glitter</code><code>/neon</code><code>/cover</code><code>/headline-wall</code><code>/reel-wall</code><code>/before-after</code><code>/zoom</code><code>/strike</code><code>/word-behind</code></div></div>
+      <div class="card"><h3>Behind you</h3><p>Your words, or copies of you, behind you.</p><div class="cmds"><code>/type-wall</code><code>/clone</code></div></div>
+      <div class="card"><h3>Cards that act out what you say</h3><p>A card above you that shows what you are talking about.</p><div class="cmds"><code>/prompt-box</code><code>/checklist</code><code>/pills</code><code>/big-word</code><code>/match</code><code>/steps</code><code>/fan-out</code><code>/tick</code><code>/switch</code><code>/pick</code><code>/phones</code><code>/counter</code><code>/green-screen</code></div></div>
+      <div class="card"><h3>Captions, test versions and fixes</h3><p>Caption styles, test versions, a carousel from your reel, clip fixes.</p><div class="cmds"><code>/captions</code><code>/trial-reels</code><code>/carousel</code><code>/stabilize</code><code>/slowmo</code></div></div>
+      <div class="card"><h3>Say when</h3><p>Tell Claude where the effect goes, in your own words.</p>
+        <div class="eg"><code>/orbit when I say 'team'</code> <code>/big-word on 'free'</code> <code>/neon saying FREE EDITS</code></div></div>
+
+    <h2>Good to know</h2>
+    <div class="card"><ul class="know">
+      <li><strong>Mac only for now.</strong> It installs ffmpeg, Node and Python through Homebrew if they are missing.</li>
+      <li><strong>You approve a preview</strong> before the final render.</li>
+      <li><strong>It never makes up numbers or quotes.</strong> The words on screen come from what you say.</li>
+      <li><strong>Credit:</strong> built on Vibha Ramprakash's free effects (MIT) and other open parts. The full list is in THIRD-PARTY.md in the <a href="https://github.com/arisouss/reel-kit" target="_blank" rel="noopener">repo</a>.</li>
+      <li>To remove the commands, the line is in the README on GitHub.</li>
+    </ul></div>
+
+    <p style="margin-top:28px"><a class="btn" href="https://github.com/arisouss/reel-kit" target="_blank" rel="noopener">Get reel-kit on GitHub</a></p>
+    <p class="small">Made by <a href="https://www.instagram.com/itsarisouss/" target="_blank" rel="noopener" style="color:var(--ink)">@itsarisouss</a>.</p>
+  </main>
+  <footer>Made by Ari, with Claude. This is my own site. It is not made by Anthropic.</footer>
+</div>
+<script>
+/* Copy button: copies the install line. If the browser refuses, the line gets selected so it can be copied by hand. */
+(function(){var b=document.getElementById('copy'),c=document.getElementById('line');if(!b||!c)return;
+  b.addEventListener('click',function(){var t=c.textContent;
+    function ok(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1800)}
+    function pick(){var r=document.createRange();r.selectNodeContents(c);var s=getSelection();s.removeAllRanges();s.addRange(r)}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,pick)}else{pick()}});})();
+</script>
+</body></html>

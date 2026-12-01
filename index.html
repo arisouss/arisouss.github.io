@@ -77,6 +77,7 @@ h1 em{font-style:normal;color:var(--acc)}
   .door.main{grid-column:1 / -1;padding:32px 30px}
   .door:not(.main){flex-direction:column}
   .door:not(.main) .go{display:none}
+  .door:last-child{grid-column:1 / -1}
 }
 
 footer{margin:64px 0 0;padding:26px 0 44px;border-top:1px solid var(--bd);font-size:.88rem;color:var(--mut)}
@@ -118,6 +119,11 @@ footer{margin:64px 0 0;padding:26px 0 44px;border-top:1px solid var(--bd);font-s
       <a class="door" href="https://github.com/arisouss/edit-like-a-pro" target="_blank" rel="noopener">
         <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></span>
         <span class="tx"><span class="tag">Free skill</span><h3>edit-like-a-pro</h3><p>A Claude Code skill that edits a raw talking video into a short. Free on GitHub.</p></span>
+        <span class="go" aria-hidden="true">→</span>
+      </a>
+      <a class="door" href="reel-kit/" data-door="reel-kit">
+        <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9.5v5l4.5-2.5z"/></svg></span>
+        <span class="tx"><span class="tag">Free skill pack</span><h3>reel-kit</h3><p>Video editing inside Claude Code. Type /edit-reel, or one effect like /orbit.</p></span>
         <span class="go" aria-hidden="true">→</span>
       </a>
       <a class="door" href="blog/" data-door="blog">

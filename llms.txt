@@ -18,7 +18,7 @@
 
 ## Free skills
 
-- [reel-kit](https://arisouss.github.io/reel-kit/): free video editing inside Claude Code. Type /edit-reel for a whole edit, or one effect like /orbit. 34 commands, Mac only for now. Code: https://github.com/arisouss/reel-kit
+- [reel-kit](https://arisouss.github.io/reel-kit/): free video editing inside Claude Code. Type /edit-reel for a whole edit, or one effect like /orbit. 34 commands. Works on Mac and Windows. Code: https://github.com/arisouss/reel-kit
 - [edit-like-a-pro](https://github.com/arisouss/edit-like-a-pro): a Claude Code skill that edits a raw talking video into a short.
 
 ## Elsewhere

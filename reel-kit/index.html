@@ -2,14 +2,14 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>reel-kit: free video editing inside Claude Code | Ari</title>
 <link rel="canonical" href="https://arisouss.github.io/reel-kit/">
-<meta name="description" content="reel-kit: free video editing inside Claude Code. Drop in a raw phone video, type /edit-reel and get a finished reel. 34 commands, Mac only for now.">
+<meta name="description" content="reel-kit: free video editing inside Claude Code. Drop in a raw phone video, type /edit-reel and get a finished reel. 34 commands. Works on Mac and Windows.">
 <meta property="og:title" content="reel-kit: free video editing inside Claude Code">
 <meta property="og:description" content="Type /edit-reel and get a finished reel. Or add one effect, like /orbit. Free, on GitHub.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://arisouss.github.io/reel-kit/">
 <meta property="og:image" content="https://arisouss.github.io/assets/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "reel-kit", "description": "reel-kit: free video editing inside Claude Code. Drop in a raw phone video, type /edit-reel and get a finished reel. 34 commands, Mac only for now.", "url": "https://arisouss.github.io/reel-kit/", "codeRepository": "https://github.com/arisouss/reel-kit", "license": "https://opensource.org/licenses/MIT", "runtimePlatform": "Claude Code on macOS", "isAccessibleForFree": true, "inLanguage": "en", "author": {"@type": "Person", "name": "Ari", "alternateName": "itsarisouss", "url": "https://arisouss.github.io/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareSourceCode", "name": "reel-kit", "description": "reel-kit: free video editing inside Claude Code. Drop in a raw phone video, type /edit-reel and get a finished reel. 34 commands. Works on Mac and Windows.", "url": "https://arisouss.github.io/reel-kit/", "codeRepository": "https://github.com/arisouss/reel-kit", "license": "https://opensource.org/licenses/MIT", "runtimePlatform": "Claude Code on macOS and Windows", "isAccessibleForFree": true, "inLanguage": "en", "author": {"@type": "Person", "name": "Ari", "alternateName": "itsarisouss", "url": "https://arisouss.github.io/"}}</script>
 <meta name="theme-color" content="#f8e9da">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23e5262b'/%3E%3C/svg%3E">
 <style>
@@ -62,7 +62,7 @@ h2{font-size:1.5rem;font-weight:800;margin:54px 0 14px}
 ol.how{margin:14px 0 0;padding-left:1.25em}
 ol.how li{margin:0 0 6px}
 .cmds{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.cmds code,.row code,.eg code{background:var(--soft);border-radius:8px;padding:5px 10px;font:600 .9rem ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--ink);white-space:nowrap}
+.cmds code,.row code,.eg code,.know code{background:var(--soft);border-radius:8px;padding:5px 10px;font:600 .9rem ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--ink);white-space:nowrap}
 .row{display:grid;gap:6px;padding:12px 0;border-top:1px solid var(--bd)}
 .row:first-of-type{border-top:0;margin-top:8px}
 .row code{justify-self:start}
@@ -87,10 +87,10 @@ footer{margin:64px 0 0;padding:26px 0 44px;border-top:1px solid var(--bd);font-s
     <a class="btn" href="https://github.com/arisouss/reel-kit" target="_blank" rel="noopener">Get reel-kit on GitHub <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     <p class="small">Free, no account. It runs on your computer. Claude Code itself needs a paid Claude plan.</p>
 
-    <h2>Install it (Mac)</h2>
+    <h2>Install it (Mac or Windows)</h2>
     <div class="card">
       <h3>Open Claude Code and paste this line</h3>
-      <div class="paste"><code id="line">Install reel-kit: clone https://github.com/arisouss/reel-kit into ~/.claude/skills/reel-kit and run its install.sh</code><button class="copy" id="copy" type="button">Copy</button></div>
+      <div class="paste"><code id="line">Install reel-kit: put https://github.com/arisouss/reel-kit into ~/.claude/skills/reel-kit (git clone, or the zip if git is missing) and run its installer: install.sh on Mac, install.ps1 on Windows</code><button class="copy" id="copy" type="button">Copy</button></div>
       <ol class="how">
         <li>Claude does the rest. The first time takes about 5 to 8 minutes and about 2 GB.</li>
         <li>Restart Claude Code.</li>
@@ -112,11 +112,11 @@ footer{margin:64px 0 0;padding:26px 0 44px;border-top:1px solid var(--bd);font-s
 
     <h2>Good to know</h2>
     <div class="card"><ul class="know">
-      <li><strong>Mac only for now.</strong> It installs ffmpeg, Node and Python through Homebrew if they are missing.</li>
+      <li><strong>Works on Mac and Windows 10 or 11.</strong> Missing ffmpeg, Node and Python are installed for you: Homebrew on Mac, winget on Windows.</li>
       <li><strong>You approve a preview</strong> before the final render.</li>
       <li><strong>It never makes up numbers or quotes.</strong> The words on screen come from what you say.</li>
       <li><strong>Credit:</strong> built on Vibha Ramprakash's free effects (MIT) and other open parts. The full list is in THIRD-PARTY.md in the <a href="https://github.com/arisouss/reel-kit" target="_blank" rel="noopener">repo</a>.</li>
-      <li>To remove the commands, the line is in the README on GitHub.</li>
+      <li>To remove the commands: run <code>install.sh --remove</code> on Mac, or <code>install.ps1 -Remove</code> on Windows. The full line is in the README on GitHub.</li>
     </ul></div>
 
     <p style="margin-top:28px"><a class="btn" href="https://github.com/arisouss/reel-kit" target="_blank" rel="noopener">Get reel-kit on GitHub</a></p>

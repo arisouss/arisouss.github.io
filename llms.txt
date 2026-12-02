@@ -14,6 +14,7 @@
 ## Blog
 
 - [Blog](https://arisouss.github.io/blog/): what Ari builds with Claude and how.
+- [The AI didn't make a bad video. I just hadn't shown it a good one.](https://arisouss.github.io/blog/what-good-looks-like/): Everyone has the same AI models now. What makes the work good is knowing what good looks like, planning before you generate, and keeping a clean folder of notes and playbooks. Ari's story and his free templates.
 - [Hi, I'm Ari. I'm learning Claude in public, and you can copy my setup.](https://arisouss.github.io/blog/hi-im-ari/): Who Ari is, why he started this site, and where a Claude beginner should start. The guides are free with no sign-up. Working with files and Claude Code needs a paid Claude plan.
 
 ## Free skills

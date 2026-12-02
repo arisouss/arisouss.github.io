@@ -70,7 +70,16 @@ ol.how li{margin:0 0 6px}
 .eg{margin-top:6px;line-height:2.1}
 ul.know{margin:0;padding-left:1.2em}
 ul.know li{margin:0 0 8px}
-.demo{border:1px dashed #cfc8b8;border-radius:20px;padding:22px;color:var(--mut);background:rgba(255,255,255,.45)}
+.loops{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+@media (min-width:720px){.loops{grid-template-columns:repeat(4,1fr)}}
+.loopc{margin:0;min-width:0}
+.lf{border-radius:16px;overflow:hidden;background:#0e0e0e;border:1px solid var(--bd);box-shadow:var(--lift);aspect-ratio:9/16}
+.lf video{display:block;width:100%;height:100%;object-fit:cover}
+.loopc figcaption{padding:10px 2px 0;font-size:.9rem;line-height:1.4}
+.loopc code{display:inline-block;background:var(--soft);border-radius:8px;padding:4px 9px;font:600 .88rem ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--ink);margin-bottom:5px}
+.loopc span{display:block}
+.more{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;justify-content:space-between;background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:16px 20px;margin-top:16px;box-shadow:var(--lift)}
+.more a{font-weight:700;color:var(--ink);text-decoration:underline;text-decoration-color:#cfc8b8;text-underline-offset:3px}
 .card a,.know a{color:var(--ink);text-decoration:underline;text-decoration-color:#cfc8b8;text-underline-offset:3px}
 footer{margin:64px 0 0;padding:26px 0 44px;border-top:1px solid var(--bd);font-size:.88rem;color:var(--mut)}
 </style></head>
@@ -99,7 +108,13 @@ footer{margin:64px 0 0;padding:26px 0 44px;border-top:1px solid var(--bd);font-s
     </div>
 
     <h2>See it work</h2>
-    <div class="demo">Demo clips are coming soon. Until then, the short videos are on <a href="https://www.instagram.com/itsarisouss/" target="_blank" rel="noopener" style="color:var(--ink)">Instagram @itsarisouss</a>.</div>
+    <div class="loops">
+      <figure class="loopc"><div class="lf"><video autoplay muted loop playsinline preload="metadata" poster="loops/orbit.jpg" width="720" height="1280" aria-label="The /orbit effect, playing in a loop"><source src="loops/orbit.mp4" type="video/mp4"></video></div><figcaption><code>/orbit</code><span>Your reels circle your video.</span></figcaption></figure>
+      <figure class="loopc"><div class="lf"><video autoplay muted loop playsinline preload="metadata" poster="loops/neon.jpg" width="720" height="1280" aria-label="The /neon effect, playing in a loop"><source src="loops/neon.mp4" type="video/mp4"></video></div><figcaption><code>/neon</code><span>The lights drop and a LED sign types your word.</span></figcaption></figure>
+      <figure class="loopc"><div class="lf"><video autoplay muted loop playsinline preload="metadata" poster="loops/carousel-spin.jpg" width="720" height="1280" aria-label="The /carousel-spin effect, playing in a loop"><source src="loops/carousel-spin.mp4" type="video/mp4"></video></div><figcaption><code>/carousel-spin</code><span>Cards spin in a 3D ring.</span></figcaption></figure>
+      <figure class="loopc"><div class="lf"><video autoplay muted loop playsinline preload="metadata" poster="loops/reel-wall.jpg" width="720" height="1280" aria-label="The /reel-wall effect, playing in a loop"><source src="loops/reel-wall.mp4" type="video/mp4"></video></div><figcaption><code>/reel-wall</code><span>Your covers fan out behind you.</span></figcaption></figure>
+    </div>
+    <div class="more"><span><strong>+30 more commands.</strong> Free.</span><a href="https://github.com/arisouss/reel-kit" target="_blank" rel="noopener">Get reel-kit on GitHub &rarr;</a></div>
 
     <h2>The 34 commands</h2>
       <div class="card"><h3>Start here</h3><p>The whole job, from the words to the finished reel.</p><div class="row"><code>/reel-script</code><span>Claude writes what to say, line by line, with the effect for each line. Then you film it.</span></div><div class="row"><code>/edit-reel</code><span>The whole edit. Claude picks the cuts, cards, effects and sounds, shows you a preview, then renders.</span></div></div>
@@ -131,5 +146,8 @@ footer{margin:64px 0 0;padding:26px 0 44px;border-top:1px solid var(--bd);font-s
     function ok(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1800)}
     function pick(){var r=document.createRange();r.selectNodeContents(c);var s=getSelection();s.removeAllRanges();s.addRange(r)}
     if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,pick)}else{pick()}});})();
+/* The loops are silent and small. If the phone asks for less motion, they show the still picture instead. */
+(function(){var v=document.querySelectorAll('.loops video'),less=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+  for(var i=0;i<v.length;i++){if(less){v[i].removeAttribute('autoplay');v[i].pause()}else{var p=v[i].play();if(p&&p.catch)p.catch(function(){})}}})();
 </script>
 </body></html>

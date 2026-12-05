@@ -5,6 +5,7 @@
 ## Main pages
 
 - [Home](https://arisouss.github.io/): who Ari is and the doors to everything else.
+- [Home, in Hebrew](https://arisouss.github.io/he/): the same home page in Hebrew. The setup kit and its lessons are also in Hebrew.
 - [Claude setup kit](https://arisouss.github.io/claude-setup-kit/Claude-Cowork-Setup.html): set Claude up once, one small step at a time, so it knows who you are and how you work.
 - [AI Bootcamp: the basics](https://arisouss.github.io/claude-setup-kit/AI-Bootcamp.html): short lessons for people who are new to Claude.
 - [AI Bootcamp: skills and agents](https://arisouss.github.io/claude-setup-kit/AI-Bootcamp-Advanced.html): what skills and agents are and how to use them.

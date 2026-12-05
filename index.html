@@ -1,155 +1,922 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ari | Claude for beginners: free setup kit and skills</title>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Learn Claude gently, in English and Hebrew | Ari Soussan</title>
+<meta name="description" content="Free, kind guides for Claude beginners, in English and Hebrew. No sign-up. One small step at a time.">
 <link rel="canonical" href="https://arisouss.github.io/">
-<meta name="google-site-verification" content="FGV0SZKIfVhJlfP67Uf-0g4DDACg_czVFtulHu_BlZg" />
-<meta name="description" content="I'm Ari. I build with Claude and share what I make: a free setup kit, a free skill and short videos for beginners.">
-<meta property="og:title" content="I'm Ari. I build with Claude. Copy my setup.">
-<meta property="og:description" content="Free guides and free skills for Claude beginners. No sign-up.">
+<link rel="alternate" hreflang="en" href="https://arisouss.github.io/">
+<link rel="alternate" hreflang="he" href="https://arisouss.github.io/he/">
+<link rel="alternate" hreflang="x-default" href="https://arisouss.github.io/">
+<meta name="google-site-verification" content="FGV0SZKIfVhJlfP67Uf-0g4DDACg_czVFtulHu_BlZg">
+<meta property="og:title" content="Learn Claude gently, one small step at a time.">
+<meta property="og:description" content="Free guides for Claude beginners, in English and Hebrew. No sign-up.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://arisouss.github.io/">
 <meta property="og:image" content="https://arisouss.github.io/assets/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"itsarisouss","url":"https://arisouss.github.io/","description":"Free guides and free skills for Claude beginners. No sign-up.","inLanguage":"en"},{"@type":"Person","name":"Ari","alternateName":"itsarisouss","url":"https://arisouss.github.io/","sameAs":["https://www.instagram.com/itsarisouss/","https://github.com/arisouss"]}]}</script>
-<meta name="theme-color" content="#f8e9da">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23e5262b'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#FAF7F0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%234F6B55'/%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Ari Soussan","alternateName":"itsarisouss","url":"https://arisouss.github.io/","description":"Free guides for Claude beginners, in English and Hebrew. No sign-up.","inLanguage":["en","he"]},{"@type":"Person","name":"Ari Soussan","alternateName":"itsarisouss","url":"https://arisouss.github.io/","sameAs":["https://www.instagram.com/itsarisouss/","https://github.com/arisouss"]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300&family=Figtree:wght@400;500;600&family=DM+Mono:wght@400;500&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
 <style>
-/* Same look as the Claude setup kit: warm paper, white cards, soft shadows.
-   Red is used twice only: one headline phrase and the one main button. */
-:root{--acc:#e5262b;--acc-ink:#b3151a;--wash:#f8e9da;--paper:#f4f1ea;--card:#fff;--bd:#e8e2d5;--ink:#2e2b25;--text:#4a463e;--mut:#8c8576;--soft:#f1ede4;
-  --lift:0 1px 2px rgba(40,30,10,.05),0 10px 24px rgba(40,30,10,.07);
-  --lift2:0 2px 4px rgba(40,30,10,.05),0 28px 64px rgba(40,30,10,.13);
-  --font:"Segoe UI",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;color:var(--text);font:18px/1.6 var(--font);-webkit-font-smoothing:antialiased;background-color:var(--paper);
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .32  0 0 0 0 .27  0 0 0 0 .2  0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),linear-gradient(180deg,var(--wash) 0,var(--paper) 100%);
-  background-repeat:repeat,no-repeat;background-size:180px 180px,100% 640px}
-a{color:inherit}
-h1,h2,h3{color:var(--ink);margin:0;letter-spacing:-.02em}
-p{margin:0}
-.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
-:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:8px}
+  :root {
+    --cream: #FAF7F0;
+    --cream-2: #F3EEE3;
+    --paper: #FFFDF8;
+    --sage: #7E9C82;
+    --sage-mid: #5F7D64;
+    --sage-deep: #4F6B55;
+    --sage-ink: #3F5845;
+    --sage-tint: #E7EEE3;
+    --sage-mist: #D5E0D2;
+    --ink: #2B2722;
+    --ink-soft: #615A50;
+    --line: #E3DDD0;
+    --radius: 24px;
+    --serif: "Fraunces", Georgia, "Times New Roman", serif;
+    --sans: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --mono: "DM Mono", ui-monospace, Menlo, monospace;
+    --gutter: 16px;
+    --ease: cubic-bezier(.22,.61,.36,1);
+  }
+  @media (min-width: 720px) { :root { --gutter: 32px; } }
 
-/* top bar */
-.bar{display:flex;align-items:center;justify-content:space-between;padding:16px 0 0}
-.brand{font-weight:800;font-size:1rem;color:var(--ink);text-decoration:none;padding:8px 0}
-.bar .ig{font-weight:600;font-size:.9rem;color:var(--ink);text-decoration:none;border:1px solid #cfc8b8;border-radius:999px;padding:8px 16px;background:rgba(255,255,255,.6)}
-.bar .ig:hover{background:#fff}
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--cream);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 17px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  img, svg { display: block; max-width: 100%; }
+  a { color: inherit; }
+  :focus-visible { outline: 2px solid var(--sage-deep); outline-offset: 3px; border-radius: 8px; }
 
-/* hero: words first, the moving picture right under them (beside them on a wide screen) */
-.hero{display:grid;gap:34px;padding:38px 0 12px;align-items:center}
-.kicker{font:700 .74rem var(--font);letter-spacing:.16em;text-transform:uppercase;color:var(--mut);margin-bottom:14px}
-h1{font-size:clamp(2.2rem,8.6vw,3.5rem);line-height:1.06;font-weight:800;letter-spacing:-.03em}
-h1 em{font-style:normal;color:var(--acc)}
-.lede{font-size:1.14rem;line-height:1.55;margin:18px 0 26px;max-width:26em}
-.btn{display:inline-flex;align-items:center;gap:10px;font:700 1.02rem var(--font);color:#fff;text-decoration:none;background:var(--acc);
-  box-shadow:0 3px 0 var(--acc-ink);border-radius:14px;padding:15px 24px;transition:background .2s,transform .2s}
-.btn:hover{background:var(--acc-ink)}
-.btn:active{transform:translateY(2px);box-shadow:0 1px 0 var(--acc-ink)}
-.loop{margin:0;min-width:0}
-.loop .frame{border-radius:20px;overflow:hidden;background:var(--card);border:1px solid var(--bd);box-shadow:var(--lift2);aspect-ratio:684/998;max-width:420px;margin:0 auto}
-.loop video{display:block;width:100%;height:100%;object-fit:cover}
-.loop figcaption{font-size:.84rem;color:var(--mut);text-align:center;margin-top:12px}
-@media (min-width:900px){
-  .hero{grid-template-columns:1.1fr .9fr;gap:64px;padding:70px 0 30px}
-  .loop .frame{max-width:400px}
-}
+  .wrap { max-width: 1120px; margin-inline: auto; padding-inline: var(--gutter); }
 
-/* doors */
-.doors-title{font-size:1.5rem;font-weight:800;margin:56px 0 18px}
-.doors{display:grid;gap:16px;grid-template-columns:1fr}
-.door{display:flex;gap:16px;align-items:flex-start;background:var(--card);border:1px solid var(--bd);border-radius:20px;padding:22px;text-decoration:none;
-  box-shadow:var(--lift);transition:transform .2s,box-shadow .2s}
-.door:hover{transform:translateY(-2px);box-shadow:var(--lift2)}
-.door .ico{flex:none;width:46px;height:46px;border-radius:50%;background:var(--soft);display:grid;place-items:center}
-.door .ico svg{width:22px;height:22px;stroke:var(--ink);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.door .tx{min-width:0;flex:1}
-.door .tag{display:block;font:700 .7rem var(--font);letter-spacing:.14em;text-transform:uppercase;color:var(--mut);margin-bottom:2px}
-.door h3{font-size:1.2rem;line-height:1.25;font-weight:800}
-.door p{font-size:.98rem;line-height:1.5;margin-top:6px;overflow-wrap:anywhere}
-.door .go{flex:none;align-self:center;color:var(--mut);font-weight:700;font-size:1.2rem;transition:transform .2s,color .2s}
-.door:hover .go{transform:translateX(3px);color:var(--ink)}
-.door.main{padding:26px 22px}
-.door.main h3{font-size:1.45rem}
-@media (min-width:900px){
-  .doors{grid-template-columns:repeat(2,1fr)}
-  .door.main{grid-column:1 / -1;padding:32px 30px}
-  .door:not(.main){flex-direction:column}
-  .door:not(.main) .go{display:none}
-  .door:last-child{grid-column:1 / -1}
-}
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-family: var(--mono); font-size: 13px; letter-spacing: .04em;
+    color: var(--sage-ink); text-transform: lowercase;
+  }
+  .eyebrow::before {
+    content: ""; inline-size: 7px; block-size: 7px; border-radius: 50%;
+    background: var(--sage);
+  }
 
-footer{margin:64px 0 0;padding:26px 0 44px;border-top:1px solid var(--bd);font-size:.88rem;color:var(--mut)}
-@media (prefers-reduced-motion:reduce){.btn,.door,.door .go{transition:none}}
-</style></head>
+  h1, h2, h3 { font-family: var(--serif); font-weight: 300; letter-spacing: -0.03em; margin: 0; color: var(--ink); }
+  h2 { font-size: clamp(30px, 4.2vw, 44px); line-height: 1.12; margin-block: 12px 14px; }
+  h2 .soft, h1 .soft { color: var(--sage-mid); font-style: italic; }
+  p { margin: 0; }
+  .lead { color: var(--ink-soft); font-size: 18px; max-inline-size: 36em; }
+
+  /* ---------- Header ---------- */
+  header.site {
+    position: sticky; inset-block-start: 0; z-index: 20;
+    background: rgba(250, 247, 240, .82);
+    -webkit-backdrop-filter: blur(14px) saturate(1.3);
+    backdrop-filter: blur(14px) saturate(1.3);
+    border-block-end: 1px solid rgba(227, 221, 208, .7);
+  }
+  .bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-block-size: 68px; }
+  .logo {
+    font-family: var(--serif); font-size: 22px; font-weight: 400; letter-spacing: -0.02em;
+    text-decoration: none; display: inline-flex; align-items: center; gap: 10px;
+    min-block-size: 44px; white-space: nowrap;
+  }
+  @media (max-width: 420px) { .logo { font-size: 19px; gap: 8px; } .logo-mark { inline-size: 24px; block-size: 24px; } .lang a { min-inline-size: 40px; } }
+  .logo-mark {
+    inline-size: 28px; block-size: 28px; border-radius: 50%;
+    background: radial-gradient(circle at 35% 35%, #A9C0A8, var(--sage-deep));
+    box-shadow: inset 0 0 0 1px rgba(255,255,255,.4);
+  }
+  .pill-nav {
+    display: none; align-items: center; gap: 2px; padding: 5px;
+    border: 1px solid var(--line); border-radius: 999px;
+    background: rgba(255, 253, 248, .7);
+    -webkit-backdrop-filter: blur(18px) saturate(1.4);
+    backdrop-filter: blur(18px) saturate(1.4);
+  }
+  .pill-nav a {
+    text-decoration: none; font-size: 15px; font-weight: 500; color: var(--ink);
+    padding-block: 9px; padding-inline: 16px; border-radius: 999px;
+    min-block-size: 44px; display: inline-flex; align-items: center; gap: 8px;
+    transition: background .3s var(--ease);
+  }
+  .pill-nav a:hover { background: var(--sage-tint); }
+  .pill-nav a.here { background: var(--sage-tint); color: var(--sage-ink); }
+  .tag-new {
+    font-family: var(--mono); font-size: 11px; padding: 1px 7px; border-radius: 999px;
+    background: var(--sage-deep); color: var(--cream);
+  }
+  .bar-end { display: flex; align-items: center; gap: 6px; }
+  .lang {
+    font-family: var(--mono); font-size: 13px; color: var(--ink-soft);
+    display: inline-flex; align-items: center; gap: 4px;
+  }
+  .lang a { text-decoration: none; min-block-size: 44px; min-inline-size: 44px; display: inline-flex; align-items: center; justify-content: center; border-radius: 10px; }
+  .lang a[aria-current] { color: var(--sage-ink); font-weight: 500; }
+  .lang a:hover { background: var(--sage-tint); }
+  .lang .he { font-family: var(--sans); font-size: 15px; }
+
+  .menu-btn {
+    min-block-size: 44px; min-inline-size: 44px; padding-inline: 14px;
+    border: 1px solid var(--line); background: var(--paper); color: var(--ink);
+    border-radius: 999px; font: 500 15px var(--sans); cursor: pointer;
+  }
+  .menu-panel { display: none; padding-block: 4px 16px; }
+  .menu-panel.open { display: block; }
+  .menu-panel a {
+    display: flex; align-items: center; justify-content: space-between;
+    min-block-size: 52px; padding-inline: 16px; text-decoration: none; font-weight: 500;
+    border-radius: 16px;
+  }
+  .menu-panel a:hover { background: var(--sage-tint); }
+
+  @media (min-width: 860px) {
+    .pill-nav { display: inline-flex; }
+    .menu-btn, .menu-panel, .menu-panel.open { display: none; }
+  }
+
+  /* ---------- Hero ---------- */
+  .hero { padding-block: 32px 8px; }
+  .hero-grid { display: grid; gap: 36px; align-items: center; }
+  @media (min-width: 960px) {
+    .hero { padding-block: 72px 24px; }
+    .hero-grid { grid-template-columns: 1.15fr .85fr; gap: 56px; }
+  }
+  .hero h1 {
+    font-size: clamp(40px, 6vw, 66px); line-height: 1.04; margin-block: 18px 20px;
+  }
+  .hero .sub { color: var(--ink-soft); font-size: 19px; max-inline-size: 30em; }
+
+  .btns { display: flex; flex-wrap: wrap; gap: 12px; margin-block-start: 30px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 12px; text-decoration: none;
+    min-block-size: 52px; border-radius: 999px; font-weight: 600; font-size: 16px;
+    transition: background .35s var(--ease), border-color .35s var(--ease), transform .35s var(--ease);
+  }
+  .btn-main {
+    background: var(--sage-deep); color: var(--cream);
+    padding-block: 6px; padding-inline: 24px 6px;
+  }
+  .btn-main:hover { background: var(--sage-ink); }
+  .btn-main .dot {
+    inline-size: 40px; block-size: 40px; border-radius: 50%;
+    background: var(--cream); color: var(--sage-deep);
+    display: inline-flex; align-items: center; justify-content: center;
+  }
+  .btn-main .dot svg { transition: transform .4s var(--ease); }
+  .btn-main:hover .dot svg { transform: translateX(3px); }
+  [dir="rtl"] .btn-main .dot svg { transform: scaleX(-1); }
+  .btn-soft {
+    padding-inline: 22px; border: 1px solid var(--line); background: var(--paper); color: var(--ink);
+  }
+  .btn-soft:hover { border-color: var(--sage); }
+
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-block-start: 26px; padding: 0; list-style: none; }
+  .chip {
+    display: inline-flex; align-items: center; gap: 7px;
+    font-family: var(--mono); font-size: 13px; color: var(--sage-ink);
+    background: var(--sage-tint); border: 1px solid var(--sage-mist);
+    padding-block: 6px; padding-inline: 10px 12px; border-radius: 999px;
+  }
+  .chip svg { flex: none; }
+
+  /* Photo placeholder: soft living panel */
+  .photo {
+    position: relative; overflow: hidden;
+    border-radius: var(--radius); border: 1px solid var(--sage-mist);
+    aspect-ratio: 4 / 5; max-block-size: 520px; inline-size: 100%;
+    background: linear-gradient(160deg, #EEF3EA, #E2EBDD 50%, #F4EFE2);
+    display: grid; place-items: center; text-align: center;
+  }
+  @media (max-width: 959px) { .photo { aspect-ratio: 5 / 4; } }
+  .photo::before {
+    content: ""; position: absolute; inset: -30%;
+    background:
+      radial-gradient(40% 40% at 30% 30%, rgba(126,156,130,.38), transparent 70%),
+      radial-gradient(45% 45% at 75% 70%, rgba(214,200,168,.45), transparent 70%),
+      radial-gradient(30% 30% at 70% 20%, rgba(255,255,255,.7), transparent 70%);
+    animation: drift 22s ease-in-out infinite alternate;
+  }
+  .photo::after {
+    content: ""; position: absolute; inset: 0; opacity: .18; mix-blend-mode: multiply;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E");
+  }
+  @keyframes drift {
+    from { transform: translate(0, 0) rotate(0deg); }
+    to { transform: translate(6%, -4%) rotate(8deg); }
+  }
+  .photo-note {
+    position: relative; z-index: 1; margin: 24px;
+    padding-block: 18px; padding-inline: 22px;
+    border: 1.5px dashed var(--sage); border-radius: 18px;
+    background: rgba(255, 253, 248, .75);
+    color: var(--sage-ink); font-size: 15px; max-inline-size: 300px;
+  }
+  .photo-note strong { display: block; font-family: var(--serif); font-weight: 400; font-size: 20px; color: var(--ink); margin-block-end: 4px; }
+
+  /* Hero fade-up, one after the other */
+  .rise { opacity: 0; transform: translateY(14px); animation: rise .9s var(--ease) forwards; animation-delay: calc(var(--i, 0) * 110ms + 120ms); }
+  @keyframes rise { to { opacity: 1; transform: none; } }
+
+  /* ---------- Sections ---------- */
+  section { padding-block: 56px; }
+  @media (min-width: 960px) { section { padding-block: 88px; } }
+
+  /* Why */
+  .why {
+    background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius);
+    padding-block: 36px; padding-inline: 24px;
+  }
+  @media (min-width: 960px) { .why { padding-block: 64px; padding-inline: 64px; } }
+  .why-lines { list-style: none; padding: 0; margin: 22px 0 0; display: grid; gap: 18px; }
+  @media (min-width: 960px) { .why-lines { grid-template-columns: repeat(3, 1fr); gap: 32px; } }
+  .why-lines li { border-block-start: 1px solid var(--line); padding-block-start: 16px; }
+  .why-lines .n { font-family: var(--mono); font-size: 13px; color: var(--sage-deep); display: block; margin-block-end: 6px; }
+  .why-lines p { font-family: var(--serif); font-size: 22px; line-height: 1.35; font-weight: 300; letter-spacing: -0.01em; }
+
+  /* Portals (bento) */
+  .portals { display: grid; gap: 16px; margin-block-start: 32px; }
+  @media (min-width: 720px) { .portals { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 1040px) {
+    .portals { grid-template-columns: repeat(3, 1fr); }
+    .span-2 { grid-column: span 2; }
+  }
+  .card {
+    position: relative; display: flex; flex-direction: column; gap: 10px;
+    background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 26px; text-decoration: none; color: var(--ink);
+    transition: border-color .4s var(--ease), transform .4s var(--ease), background .4s var(--ease);
+    min-block-size: 200px;
+  }
+  a.card:hover { border-color: var(--sage); transform: translateY(-3px); }
+  .card h3 { font-size: 27px; line-height: 1.15; }
+  .card p { color: var(--ink-soft); }
+  .card .go {
+    margin-block-start: auto; display: inline-flex; align-items: center; gap: 8px;
+    font-weight: 600; font-size: 15px; color: var(--sage-deep);
+  }
+  .card .go svg { transition: transform .4s var(--ease); }
+  a.card:hover .go svg { transform: translateX(3px); }
+  .status {
+    align-self: flex-start; font-family: var(--mono); font-size: 12px;
+    padding-block: 3px; padding-inline: 9px; border-radius: 999px;
+    background: var(--sage-tint); color: var(--sage-ink); border: 1px solid var(--sage-mist);
+  }
+  .status.soon { background: var(--cream-2); color: var(--ink-soft); border-color: var(--line); }
+  .card.soon { background: transparent; border-style: dashed; }
+
+  .card.feature { gap: 20px; }
+  @media (min-width: 720px) { .card.feature { flex-direction: row; align-items: stretch; } }
+  .card.feature .text { display: flex; flex-direction: column; gap: 10px; flex: 1; }
+  .card.feature h3 { font-size: 32px; }
+  .inner {
+    flex: 1; border-radius: 18px; background: linear-gradient(170deg, var(--sage-tint), #F1EEE3);
+    border: 1px solid var(--sage-mist); padding: 18px; display: grid; gap: 10px; align-content: center;
+  }
+  .mini {
+    display: flex; align-items: center; gap: 10px; background: var(--paper);
+    border: 1px solid var(--line); border-radius: 14px; padding-block: 10px; padding-inline: 12px;
+    font-size: 15px;
+  }
+  .mini .tick {
+    flex: none; inline-size: 22px; block-size: 22px; border-radius: 50%;
+    background: var(--sage-deep); color: var(--cream); display: grid; place-items: center;
+  }
+  .mini.todo .tick { background: transparent; border: 1.5px solid var(--sage); }
+  .mini.todo { color: var(--ink-soft); }
+
+  /* Mix: handwritten note (from D) */
+  .btns { align-items: flex-start; }
+  .start { display: flex; flex-direction: column; align-items: flex-start; }
+  .note {
+    display: flex; align-items: flex-start; gap: 4px; margin: 0;
+    margin-block-start: 4px; margin-inline-start: 28px;
+    font-family: "Caveat", cursive; font-size: 25px; font-weight: 700; line-height: 1.1;
+    color: var(--sage-deep);
+  }
+  .note svg { flex: none; }
+  .note span { padding-block-start: 16px; }
+  [dir="rtl"] .flip-rtl { transform: scaleX(-1); }
+  @media (min-width: 560px) {
+    .btns { margin-block-end: 64px; }
+    .start { position: relative; }
+    .note { position: absolute; inset-block-start: 100%; inset-inline-start: 0; white-space: nowrap; }
+    .btns + .chips { margin-block-start: 0; }
+  }
+  .card.feature .facts { display: flex; flex-wrap: wrap; gap: 6px; margin-block: 6px 14px; padding: 0; list-style: none; }
+  .card.feature .facts li {
+    font-family: var(--mono); font-size: 12px; padding-block: 4px; padding-inline: 10px; border-radius: 999px;
+    background: var(--sage-tint); color: var(--sage-ink); border: 1px solid var(--sage-mist);
+  }
+
+  /* Mix: a small picture inside each card (from C) */
+  .card.has-pic .go { margin-block-start: 2px; }
+  .pic {
+    margin-block-start: auto; border-radius: 16px; padding: 12px;
+    background: linear-gradient(170deg, var(--sage-tint), #F1EEE3);
+    border: 1px solid var(--sage-mist); display: grid; gap: 7px;
+    transition: background .4s var(--ease);
+  }
+  .card.has-pic > p { margin-block-end: 4px; }
+  .card.has-pic .go { margin-block-end: 12px; }
+  .pic .row {
+    display: flex; align-items: center; gap: 9px; background: var(--paper);
+    border: 1px solid var(--line); border-radius: 11px; padding-block: 7px; padding-inline: 10px;
+    font-size: 14px; color: var(--ink);
+  }
+  .pic .num {
+    flex: none; inline-size: 20px; block-size: 20px; border-radius: 50%; display: grid; place-items: center;
+    font-family: var(--mono); font-size: 11px; background: var(--sage-tint); color: var(--sage-ink);
+    border: 1px solid var(--sage-mist);
+  }
+  .pic .row:first-child .num { background: var(--sage-deep); color: var(--cream); border-color: var(--sage-deep); }
+  .pic.page { background: linear-gradient(170deg, #F4F0E4, var(--sage-tint)); }
+  .pic .sheet { background: var(--paper); border: 1px solid var(--line); border-radius: 11px; padding: 12px; display: grid; gap: 7px; }
+  .pic .ln { block-size: 7px; border-radius: 99px; background: var(--sage-mist); }
+  .pic .ln.t { inline-size: 55%; background: var(--sage); block-size: 9px; }
+  .pic .ln.s { inline-size: 80%; }
+  .pic .ln.xs { inline-size: 62%; }
+  .pic.reel { grid-template-columns: auto 1fr; align-items: center; gap: 14px; padding-inline: 18px; }
+  .pic .phone {
+    inline-size: 46px; block-size: 78px; border-radius: 11px; border: 2px solid var(--paper);
+    background: linear-gradient(160deg, var(--sage), var(--sage-mist)); display: grid; place-items: center;
+    box-shadow: 0 0 0 1px var(--sage-mist);
+  }
+  .pic .play { inline-size: 22px; block-size: 22px; border-radius: 50%; background: var(--paper); color: var(--sage-deep); display: grid; place-items: center; }
+  .pic .bars { display: grid; gap: 7px; }
+  .pic .bars .ln:nth-child(2) { inline-size: 70%; background: #E6DCC6; }
+  .pic .bars .ln:nth-child(3) { inline-size: 85%; }
+  .pic.shelf { grid-template-columns: repeat(3, 1fr); background: transparent; border-style: dashed; border-color: var(--line); }
+  .pic .slot { block-size: 34px; border-radius: 10px; border: 1px dashed #CFC8B8; display: grid; place-items: center; color: #A9A294; }
+  a.card:hover .pic { background: linear-gradient(170deg, var(--sage-mist), #F1EEE3); }
+
+  /* ===== Full page additions (4 Dec 2026) ===== */
+  html { scroll-behavior: smooth; }
+  section[id], div[id="story"] { scroll-margin-block-start: 90px; }
+
+  /* headline words settle in softly, one after the other */
+  .js .hero h1 .w { display: inline-block; opacity: 0; transform: translateY(.5em); transition: opacity .7s var(--ease), transform .8s cubic-bezier(.34,1.4,.64,1); transition-delay: calc(var(--w) * 45ms + 200ms); }
+  .js .hero h1.go .w { opacity: 1; transform: none; }
+  .js .hero h1.rise { animation: none; opacity: 1; transform: none; }
+
+  /* the soft light in the photo panel follows the pointer a little */
+  .photo::before { translate: calc(var(--mx, 0) * 5%) calc(var(--my, 0) * 5%); transition: translate 1.2s var(--ease); }
+
+  /* Story */
+  .story { display: grid; gap: 28px; align-items: start; }
+  @media (min-width: 960px) { .story { grid-template-columns: 1.1fr .9fr; gap: 64px; } }
+  .story .prose { display: grid; gap: 16px; font-size: 18px; color: var(--ink-soft); max-inline-size: 34em; }
+  .story .prose strong { color: var(--ink); font-weight: 500; }
+  .story .more { display: inline-flex; align-items: center; gap: 8px; min-block-size: 44px; font-weight: 600; font-size: 15px; color: var(--sage-deep); text-decoration: none; }
+  .story .more:hover { text-decoration: underline; }
+  .quote {
+    position: relative; border-radius: var(--radius); padding-block: 32px; padding-inline: 30px;
+    background: linear-gradient(160deg, var(--sage-tint), #F3EFE3); border: 1px solid var(--sage-mist);
+  }
+  .quote p { font-family: var(--serif); font-weight: 300; font-style: italic; font-size: clamp(26px, 3vw, 34px); line-height: 1.2; letter-spacing: -0.02em; color: var(--sage-ink); }
+  .quote .by { display: block; margin-block-start: 16px; font-family: var(--mono); font-size: 13px; color: var(--ink-soft); }
+  .quote ul { margin-block: 22px 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+  .quote li { display: flex; gap: 10px; align-items: flex-start; font-size: 15.5px; color: var(--ink); }
+  .quote li svg { flex: none; margin-block-start: 4px; color: var(--sage-deep); }
+
+  /* FAQ */
+  .faq-grid { display: grid; gap: 28px; }
+  @media (min-width: 960px) { .faq-grid { grid-template-columns: .8fr 1.2fr; gap: 64px; align-items: start; } }
+  .faq { display: grid; gap: 10px; }
+  .faq details { background: var(--paper); border: 1px solid var(--line); border-radius: 18px; transition: border-color .4s var(--ease); }
+  .faq details[open], .faq details:hover { border-color: var(--sage); }
+  .faq summary {
+    list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    min-block-size: 60px; padding-block: 14px; padding-inline: 20px;
+    font-family: var(--serif); font-size: 20px; font-weight: 400; letter-spacing: -0.01em; color: var(--ink);
+  }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary .pm { flex: none; inline-size: 28px; block-size: 28px; border-radius: 50%; background: var(--sage-tint); border: 1px solid var(--sage-mist); color: var(--sage-ink); display: grid; place-items: center; transition: transform .4s var(--ease), background .4s var(--ease); }
+  .faq details[open] summary .pm { transform: rotate(45deg); background: var(--sage-deep); color: var(--cream); border-color: var(--sage-deep); }
+  .faq .a { padding-block: 0 18px; padding-inline: 20px; color: var(--ink-soft); max-inline-size: 38em; }
+  .faq .a a { color: var(--sage-deep); font-weight: 500; }
+
+  /* Say hi */
+  .sayhi { text-align: center; border-radius: var(--radius); padding-block: 48px; padding-inline: 24px; background: linear-gradient(120deg, var(--sage-tint), #F3EFE3); border: 1px solid var(--sage-mist); }
+  .sayhi h2 { margin-block: 10px 10px; }
+  .sayhi p { color: var(--ink-soft); font-size: 18px; max-inline-size: 30em; margin-inline: auto; }
+  .sayhi .btns { justify-content: center; margin-block-end: 0; align-items: center; }
+  .foot .links { display: flex; flex-wrap: wrap; gap: 4px 20px; align-items: center; }
+  .btn .dot svg, .go svg, .more svg { transition: transform .4s var(--ease); }
+  [dir="rtl"] .btn .dot svg, [dir="rtl"] .go svg, [dir="rtl"] .more svg, [dir="rtl"] .menu-panel a > span[aria-hidden] { transform: scaleX(-1); }
+  [dir="rtl"] a.card:hover .go svg { transform: scaleX(-1) translateX(3px); }
+  .tag-lang { font-family: var(--mono); font-size: 11px; padding-block: 2px; padding-inline: 7px; border-radius: 999px; border: 1px solid var(--line); color: var(--ink-soft); background: var(--cream); margin-inline-start: 8px; vertical-align: middle; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .js .hero h1 .w { opacity: 1; transform: none; }
+    .photo::before { translate: none; }
+  }
+
+  .news-form { display: flex; flex-wrap: wrap; gap: 8px; margin-block-start: 6px; }
+  .news-form label { inline-size: 100%; font-size: 14px; color: var(--ink-soft); }
+  .news-form input {
+    flex: 1 1 200px; min-block-size: 48px; padding-inline: 16px; border-radius: 999px;
+    border: 1px solid var(--line); background: var(--cream-2); color: var(--ink-soft);
+    font: 16px var(--sans);
+  }
+  .news-form button {
+    min-block-size: 48px; padding-inline: 20px; border-radius: 999px; border: 1px solid var(--line);
+    background: var(--cream-2); color: var(--ink-soft); font: 600 15px var(--sans);
+  }
+
+  /* How it works: step rail */
+  .how-grid { display: grid; gap: 28px; }
+  @media (min-width: 960px) { .how-grid { grid-template-columns: .9fr 1.1fr; gap: 64px; align-items: start; } }
+  .rail { list-style: none; margin: 0; padding: 0; position: relative; }
+  .rail::before {
+    content: ""; position: absolute; inset-block: 26px 26px; inset-inline-start: 21px;
+    inline-size: 1px; background: var(--sage-mist);
+  }
+  .step { position: relative; }
+  .step-btn {
+    inline-size: 100%; display: flex; align-items: center; gap: 18px;
+    background: none; border: 0; cursor: pointer; text-align: start; color: var(--ink);
+    padding-block: 10px; padding-inline: 0; min-block-size: 56px;
+    font: inherit;
+  }
+  .step-dot {
+    position: relative; z-index: 1; flex: none;
+    inline-size: 43px; block-size: 43px; border-radius: 50%;
+    display: grid; place-items: center;
+    background: var(--cream); border: 1px solid var(--sage-mist);
+    font-family: var(--mono); font-size: 14px; color: var(--sage-deep);
+    transition: background .4s var(--ease), color .4s var(--ease), border-color .4s var(--ease);
+  }
+  .step.active .step-dot { background: var(--sage-deep); color: var(--cream); border-color: var(--sage-deep); }
+  .step-title { font-family: var(--serif); font-size: 24px; font-weight: 300; letter-spacing: -0.02em; line-height: 1.2; }
+  .step:not(.active) .step-title { color: var(--ink-soft); }
+  .step-body {
+    display: grid; grid-template-rows: 0fr; transition: grid-template-rows .5s var(--ease);
+    padding-inline-start: 61px;
+  }
+  .step.active .step-body { grid-template-rows: 1fr; }
+  .step-body > div { overflow: hidden; }
+  .step-body p { color: var(--ink-soft); padding-block: 0 18px; max-inline-size: 30em; }
+  .step-body .time {
+    display: inline-block; margin-block-end: 18px; font-family: var(--mono); font-size: 12px;
+    color: var(--sage-ink); background: var(--sage-tint); border-radius: 999px; padding-block: 3px; padding-inline: 9px;
+  }
+
+  /* Blog strip */
+  .posts { display: grid; gap: 20px; margin-block-start: 32px; }
+  @media (min-width: 800px) { .posts { grid-template-columns: 1fr 1fr; } }
+  .post {
+    text-decoration: none; color: var(--ink); display: flex; flex-direction: column;
+    background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden;
+    transition: border-color .4s var(--ease), transform .4s var(--ease);
+  }
+  .post:hover { border-color: var(--sage); transform: translateY(-3px); }
+  .cover { position: relative; aspect-ratio: 16 / 8; overflow: hidden; }
+  .cover-1 { background: linear-gradient(150deg, #DCE6D7, #EEF1E6 55%, #F5EFE1); }
+  .cover-2 { background: linear-gradient(200deg, #E9E2D0, #EEF0E6 50%, #D3E0D0); }
+  .cover .frame {
+    position: absolute; inset-block: 22%; inline-size: 30%; border-radius: 14px;
+    background: rgba(255,253,248,.85); border: 1px solid rgba(79,107,85,.25);
+  }
+  .cover .frame.a { inset-inline-start: 16%; transform: rotate(-4deg); }
+  .cover .frame.b { inset-inline-start: 52%; transform: rotate(3deg); border: 1.5px solid var(--sage-deep); }
+  .cover .frame.b::after {
+    content: ""; position: absolute; inset-block-start: -11px; inset-inline-end: -11px;
+    inline-size: 26px; block-size: 26px; border-radius: 50%; background: var(--sage-deep);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FAF7F0' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E");
+    background-size: 15px; background-repeat: no-repeat; background-position: center;
+  }
+  .cover .frame::before {
+    content: ""; position: absolute; inset-inline: 14%; inset-block-start: 18%; block-size: 8px; border-radius: 4px;
+    background: var(--sage-mist); box-shadow: 0 16px 0 var(--sage-mist), 0 32px 0 #E8E1D2;
+  }
+  .cover .hi {
+    position: absolute; inset-inline-start: 9%; inset-block-end: 4%;
+    font-family: var(--serif); font-style: italic; font-weight: 300; font-size: clamp(80px, 12vw, 130px);
+    line-height: 1; color: var(--sage-deep); letter-spacing: -0.04em;
+  }
+  .cover .sun {
+    position: absolute; inset-inline-end: 12%; inset-block-start: 18%;
+    inline-size: 28%; aspect-ratio: 1; border-radius: 50%;
+    background: radial-gradient(circle at 40% 40%, #FFFDF8, #E5D9BC);
+    box-shadow: 0 0 0 14px rgba(255,253,248,.35);
+  }
+  .post-body { padding: 24px; display: flex; flex-direction: column; gap: 10px; }
+  .post-date { font-family: var(--mono); font-size: 13px; color: var(--sage-ink); }
+  .post h3 { font-size: 24px; line-height: 1.25; }
+  .post p { color: var(--ink-soft); }
+
+  /* Stuck note */
+  .stuck {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;
+    border-radius: var(--radius); padding-block: 28px; padding-inline: 28px;
+    background: linear-gradient(120deg, var(--sage-tint), #F3EFE3);
+    border: 1px solid var(--sage-mist);
+  }
+  .stuck p { font-family: var(--serif); font-size: 24px; font-weight: 300; letter-spacing: -0.02em; line-height: 1.3; }
+  .stuck p span { color: var(--sage-mid); font-style: italic; }
+
+  /* Footer */
+  footer { padding-block: 40px 56px; border-block-start: 1px solid var(--line); margin-block-start: 24px; }
+  .foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; color: var(--ink-soft); font-size: 15px; }
+  .foot a { min-block-size: 44px; display: inline-flex; align-items: center; color: var(--sage-deep); font-weight: 500; text-decoration: none; }
+  .foot a:hover { text-decoration: underline; }
+
+  /* Soft reveal on scroll */
+  .js .reveal { opacity: 0; transform: translateY(16px); transition: opacity 1s var(--ease), transform 1s var(--ease); }
+  .js .reveal.in { opacity: 1; transform: none; }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    .rise { opacity: 1; transform: none; }
+    .js .reveal { opacity: 1; transform: none; }
+  }
+</style>
+<script type="application/ld+json" id="faq-ld">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is Claude?", "acceptedAnswer": {"@type": "Answer", "text": "Claude is an AI you can talk to, a bit like ChatGPT. You write to it in plain words, and it helps you write, plan and learn. That's all you need to know to start."}}, {"@type": "Question", "name": "Is it really free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Every guide here is free, with no sign-up. Claude itself has a free plan. Working with your own files and with Claude Code needs a paid Claude plan, and the page tells you when."}}, {"@type": "Question", "name": "Do I need to know how to code?", "acceptedAnswer": {"@type": "Answer", "text": "No. I don't either. You copy, paste, and read what happens."}}, {"@type": "Question", "name": "Is it in Hebrew?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. The Setup Kit and its lessons come in English and Hebrew. Claude itself also reads and writes Hebrew. The blog is in English for now."}}, {"@type": "Question", "name": "Mac or Windows?", "acceptedAnswer": {"@type": "Answer", "text": "Both work."}}, {"@type": "Question", "name": "Is this made by Anthropic?", "acceptedAnswer": {"@type": "Answer", "text": "No. Anthropic makes Claude. This is my own site. I just use Claude a lot."}}, {"@type": "Question", "name": "I'm stuck. What now?", "acceptedAnswer": {"@type": "Answer", "text": "That's normal, and it happens to me too. Take a break, try once more, or write to me and I'll help."}}]}</script>
+</head>
 <body>
-<div class="wrap">
 
-  <header class="bar">
-    <a class="brand" href="./">itsarisouss</a>
-    <nav style="display:flex;gap:8px;align-items:center"><a href="blog/" style="font-weight:600;font-size:.9rem;color:var(--ink);text-decoration:none;padding:8px 10px">Blog</a><a class="ig" href="https://www.instagram.com/itsarisouss/" target="_blank" rel="noopener">Instagram</a></nav>
-  </header>
-
-  <main>
-    <section class="hero">
-      <div>
-        <p class="kicker">Claude, for beginners</p>
-        <h1>I'm Ari. I build with Claude. <em>Copy my setup.</em></h1>
-        <p class="lede">I share what I learn as I go. Free guides and free skills. No sign-up.</p>
-        <a class="btn" href="https://arisouss.github.io/claude-setup-kit/">Open the Claude setup kit <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<header class="site">
+  <div class="wrap">
+    <div class="bar">
+      <a class="logo" href="#top" aria-label="Ari Soussan, home"><span class="logo-mark" aria-hidden="true"></span>Ari Soussan</a>
+      <nav class="pill-nav" aria-label="Main">
+        <a class="here" href="https://arisouss.github.io/claude-setup-kit/">Setup Kit</a>
+        <a href="https://arisouss.github.io/claude-setup-kit/AI-Bootcamp.html">Lessons</a>
+        <a href="https://arisouss.github.io/blog/">Blog</a>
+        <a href="https://arisouss.github.io/reel-kit/">Reel kit <span class="tag-new">New</span></a>
+      </nav>
+      <div class="bar-end">
+        <span class="lang"><a href="./" aria-current="true" lang="en" hreflang="en">EN</a><span aria-hidden="true">|</span><a class="he" href="he/" lang="he" hreflang="he">עברית</a></span>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
       </div>
-      <figure class="loop">
-        <div class="frame">
-          <video id="heroLoop" muted loop playsinline autoplay preload="metadata" poster="assets/hero-poster.jpg" width="684" height="998" aria-label="The setup chat from the Claude setup kit, playing in a loop">
-            <source src="assets/hero-loop.mp4" type="video/mp4">
-          </video>
-        </div>
-        <figcaption>From the setup kit. Dana is a made-up example.</figcaption>
-      </figure>
-    </section>
-
-    <h2 class="doors-title">Pick a door</h2>
-    <div class="doors">
-      <a class="door main" href="https://arisouss.github.io/claude-setup-kit/">
-        <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></span>
-        <span class="tx"><span class="tag">Start here · Free</span><h3>Claude setup kit</h3><p>Set Claude up once, one small step at a time. Then the basics, tips, skills and Claude Code.</p></span>
-        <span class="go" aria-hidden="true">→</span>
-      </a>
-      <a class="door" href="https://github.com/arisouss/edit-like-a-pro" target="_blank" rel="noopener">
-        <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></span>
-        <span class="tx"><span class="tag">Free skill</span><h3>edit-like-a-pro</h3><p>A Claude Code skill that edits a raw talking video into a short. Free on GitHub.</p></span>
-        <span class="go" aria-hidden="true">→</span>
-      </a>
-      <a class="door" href="reel-kit/" data-door="reel-kit">
-        <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M10 9.5v5l4.5-2.5z"/></svg></span>
-        <span class="tx"><span class="tag">Free skill pack</span><h3>reel-kit</h3><p>Video editing inside Claude Code. Type /edit-reel, or one effect like /orbit.</p></span>
-        <span class="go" aria-hidden="true">→</span>
-      </a>
-      <a class="door" href="blog/" data-door="blog">
-        <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11l3 3v13H5zM9 9h6M9 13h6M9 17h4"/></svg></span>
-        <span class="tx"><span class="tag">Read</span><h3>Blog</h3><p>Who I am, what I build with Claude, and how I do it.</p></span>
-        <span class="go" aria-hidden="true">→</span>
-      </a>
-      <a class="door" href="https://www.instagram.com/itsarisouss/" target="_blank" rel="noopener">
-        <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg></span>
-        <span class="tx"><span class="tag">Watch</span><h3>@itsarisouss</h3><p>Short videos on Instagram. I show what I build and how I do it.</p></span>
-        <span class="go" aria-hidden="true">→</span>
-      </a>
-      <a class="door" href="mailto:itsarisouss@gmail.com">
-        <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
-        <span class="tx"><span class="tag">Contact</span><h3>Say hi</h3><p>Questions or ideas? Write to itsarisouss@gmail.com</p></span>
-        <span class="go" aria-hidden="true">→</span>
-      </a>
     </div>
-  </main>
+    <div class="menu-panel" id="menu">
+      <a href="https://arisouss.github.io/claude-setup-kit/">Setup Kit <span aria-hidden="true">&rarr;</span></a>
+      <a href="https://arisouss.github.io/claude-setup-kit/AI-Bootcamp.html">Lessons <span aria-hidden="true">&rarr;</span></a>
+      <a href="https://arisouss.github.io/blog/">Blog <span aria-hidden="true">&rarr;</span></a>
+      <a href="https://arisouss.github.io/reel-kit/">Reel kit <span class="tag-new">New</span></a>
+    </div>
+  </div>
+</header>
 
-  <footer>Made by Ari, with Claude. This is my own site. It is not made by Anthropic.</footer>
-</div>
+<main id="top">
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow rise" style="--i:0">Claude for beginners, in English and Hebrew</span>
+        <h1 class="rise" style="--i:1">Learn AI gently, <span class="soft">one small step at a time.</span></h1>
+        <p class="sub rise" style="--i:2">I'm Ari. I'm a marketer with a regular office job, not a programmer. I learned Claude slowly, and I share each step so you can copy it.</p>
+        <div class="btns rise" style="--i:3">
+          <div class="start">
+          <a class="btn btn-main" href="https://arisouss.github.io/claude-setup-kit/">Start here, it's free
+            <span class="dot" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+            <p class="note" aria-hidden="true">
+              <svg class="flip-rtl" width="34" height="38" viewBox="0 0 34 38" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M28 34 C 12 32, 6 22, 10 6"/><path d="M4 11 L10 4 L15 11"/></svg>
+              <span>start here, it's the easy part</span>
+            </p>
+          </div>
+          <a class="btn btn-soft" href="#story">Read my story</a>
+        </div>
+        <ul class="chips rise" style="--i:4" aria-label="What to expect">
+          <li class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Free</li>
+          <li class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>No sign-up</li>
+          <li class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>English and Hebrew</li>
+          <li class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>One small step at a time</li>
+        </ul>
+      </div>
+      <div class="photo rise" style="--i:3" aria-hidden="true"></div>
+    </div>
+  </div>
+
+  <!-- Why this exists -->
+  <section aria-labelledby="why-title">
+    <div class="wrap">
+      <div class="why reveal">
+        <span class="eyebrow">Why this exists</span>
+        <h2 id="why-title">AI should feel <span class="soft">kind, not scary.</span></h2>
+        <ul class="why-lines">
+          <li><span class="n">01</span><p>Everyone has the same AI now.</p></li>
+          <li><span class="n">02</span><p>Learning to use it should be free, and in your own language.</p></li>
+          <li><span class="n">03</span><p>I'm still learning too. I'll tell you what worked, and what didn't.</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portals -->
+  <section aria-labelledby="portals-title" style="padding-block-start: 0">
+    <div class="wrap">
+      <div class="reveal">
+        <span class="eyebrow">Where to go</span>
+        <h2 id="portals-title">Pick a door. <span class="soft">Any door is fine.</span></h2>
+        <p class="lead">New here? The Setup Kit is the best first step.</p>
+      </div>
+
+      <div class="portals">
+        <a class="card feature span-2 reveal" href="https://arisouss.github.io/claude-setup-kit/">
+          <div class="text">
+            <span class="status">Start here</span>
+            <h3>Setup Kit</h3>
+            <p>Set Claude up once. It remembers who you are.</p>
+            <ul class="facts" aria-label="Good to know"><li>About 40 minutes</li><li>14 small steps</li><li>Mac or Windows</li></ul>
+            <span class="go">Open the Setup Kit <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </div>
+          <div class="inner" aria-hidden="true">
+            <div class="mini"><span class="tick"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Tell Claude a little about you</div>
+            <div class="mini"><span class="tick"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Save it once</div>
+            <div class="mini todo"><span class="tick"></span>Next time, it already knows you</div>
+          </div>
+        </a>
+
+        <a class="card has-pic reveal" href="https://arisouss.github.io/claude-setup-kit/Claude-Code.html">
+          <span class="status">Lessons</span>
+          <h3>Claude Code lessons</h3>
+          <p>Let Claude help with your own files. First steps, explained slowly.</p>
+          <span class="go">Start lesson 1 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <div class="pic" aria-hidden="true">
+            <div class="row"><span class="num">1</span>Download the starter folder</div>
+            <div class="row"><span class="num">2</span>Open the folder</div>
+            <div class="row"><span class="num">3</span>Say three words</div>
+          </div>
+        </a>
+
+        <a class="card has-pic reveal" href="https://arisouss.github.io/claude-setup-kit/AI-Bootcamp.html">
+          <span class="status">Short lessons</span>
+          <h3>AI Bootcamp</h3>
+          <p>12 short lessons on how Claude really works, in plain words.</p>
+          <span class="go">Take a look <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <div class="pic" aria-hidden="true">
+            <div class="row"><span class="num">1</span>What is Claude, really?</div>
+            <div class="row"><span class="num">2</span>The app or the browser?</div>
+            <div class="row"><span class="num">3</span>How Claude remembers</div>
+          </div>
+        </a>
+
+        <a class="card has-pic reveal" href="https://arisouss.github.io/blog/">
+          <span class="status">Blog</span>
+          <h3>Blog</h3>
+          <p>Short, honest notes on what I tried and what I learned.</p>
+          <span class="go">Read the blog <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <div class="pic page" aria-hidden="true">
+            <div class="sheet"><span class="ln t"></span><span class="ln"></span><span class="ln s"></span><span class="ln xs"></span></div>
+          </div>
+        </a>
+
+        <a class="card has-pic reveal" href="https://arisouss.github.io/reel-kit/">
+          <span class="status">New</span>
+          <h3>Reel kit</h3>
+          <p>Edit short videos with Claude.</p>
+          <span class="go">See the reel kit <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <div class="pic reel" aria-hidden="true">
+            <div class="phone"><span class="play"><svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4l14 8-14 8z"/></svg></span></div>
+            <div class="bars"><span class="ln"></span><span class="ln"></span><span class="ln"></span></div>
+          </div>
+        </a>
+
+        <div class="card soon reveal">
+          <span class="status soon">Coming soon</span>
+          <h3>Skills directory</h3>
+          <p>Ready-made helpers you can add to Claude.</p>
+          <div class="pic shelf" aria-hidden="true">
+            <span class="slot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+            <span class="slot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+            <span class="slot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+            <span class="slot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+            <span class="slot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+            <span class="slot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+          </div>
+        </div>
+
+        <div class="card soon span-2 reveal">
+          <span class="status soon">Coming soon</span>
+          <h3>Newsletter</h3>
+          <p>One kind email when something new is ready. Nothing more.</p>
+          <form class="news-form" onsubmit="return false" aria-label="Newsletter, coming soon">
+            <label for="news-email">Your email (not open yet)</label>
+            <input id="news-email" type="email" disabled>
+            <button type="button" disabled>Soon</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section aria-labelledby="how-title" style="padding-block-start: 0">
+    <div class="wrap how-grid">
+      <div class="reveal">
+        <span class="eyebrow">How it works</span>
+        <h2 id="how-title">Three steps. <span class="soft">No rush.</span></h2>
+        <p class="lead">You don't need to know anything first. Tap a step to read it.</p>
+      </div>
+      <ol class="rail reveal" id="rail">
+        <li class="step active">
+          <button class="step-btn" type="button" aria-expanded="true" aria-controls="s1"><span class="step-dot">1</span><span class="step-title">Pick one small step</span></button>
+          <div class="step-body" id="s1"><div><p>Each one is short and stands on its own. Do one today, or one a week.</p><span class="time">10 to 15 minutes</span></div></div>
+        </li>
+        <li class="step">
+          <button class="step-btn" type="button" aria-expanded="false" aria-controls="s2"><span class="step-dot">2</span><span class="step-title">Do it on your own computer</span></button>
+          <div class="step-body" id="s2"><div><p>Copy, paste, done. If something looks odd, that's normal. Try again, or write to me.</p><span class="time">Copy and paste</span></div></div>
+        </li>
+        <li class="step">
+          <button class="step-btn" type="button" aria-expanded="false" aria-controls="s3"><span class="step-dot">3</span><span class="step-title">Keep what you built</span></button>
+          <div class="step-body" id="s3"><div><p>It stays with you. Next time you open Claude, it already knows you a little better.</p><span class="time">Yours to keep</span></div></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section id="story" aria-labelledby="story-title" style="padding-block-start: 0">
+    <div class="wrap story">
+      <div class="reveal">
+        <span class="eyebrow">Who is behind this</span>
+        <h2 id="story-title">Hi, I'm Ari. <span class="soft">I'm learning too.</span></h2>
+        <div class="prose">
+          <p>I have a regular office job in marketing. <strong>I'm not a developer, and I'm not a genius.</strong></p>
+          <p>How I learn is simple. I ask Claude. Then I ask it to explain it like I'm five. Then I ask again, until it clicks.</p>
+          <p>I got tired of telling Claude who I am every morning. So I wrote it down once, in one folder. That small fix became the Setup Kit, and then this site.</p>
+          <p>I don't know everything, and I'll say so when I don't. If I get something wrong, tell me and I'll fix it.</p>
+          <a class="more" href="https://arisouss.github.io/blog/hi-im-ari/">Read the longer version <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+      <aside class="quote reveal" aria-label="A note from Ari">
+        <p>If I can do it, you can do it too.</p>
+        <span class="by">Ari</span>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Someone made this world feel welcoming when I was new. I want to pass that on.</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>I share the real things I build for my own work.</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>We're all new at this.</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Latest from the blog -->
+  <section aria-labelledby="blog-title" style="padding-block-start: 0">
+    <div class="wrap">
+      <div class="reveal">
+        <span class="eyebrow">From the blog</span>
+        <h2 id="blog-title">Latest notes</h2>
+      </div>
+      <div class="posts">
+        <a class="post reveal" href="https://arisouss.github.io/blog/what-good-looks-like/">
+          <div class="cover cover-1" aria-hidden="true"><span class="frame a"></span><span class="frame b"></span></div>
+          <div class="post-body">
+            <span class="post-date"><time datetime="2026-12-02">2 Dec 2026</time></span>
+            <h3>The AI didn't make a bad video. I just hadn't shown it a good one.</h3>
+            <p>Everyone has the same AI now. The skill is knowing what good looks like.</p>
+          </div>
+        </a>
+        <a class="post reveal" href="https://arisouss.github.io/blog/hi-im-ari/">
+          <div class="cover cover-2" aria-hidden="true"><span class="sun"></span><span class="hi">Hi.</span></div>
+          <div class="post-body">
+            <span class="post-date"><time datetime="2026-11-30">30 Nov 2026</time></span>
+            <h3>Hi, I'm Ari. I'm learning Claude in public, and you can copy my setup.</h3>
+            <p>Why this site exists, and where a beginner should start.</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title" style="padding-block-start: 0">
+    <div class="wrap faq-grid">
+      <div class="reveal">
+        <span class="eyebrow">Good questions</span>
+        <h2 id="faq-title">It's fine to ask. <span class="soft">Everyone does.</span></h2>
+        <p class="lead">Short answers to what people ask first.</p>
+      </div>
+      <div class="faq reveal">
+        <details open><summary>What is Claude?<span class="pm" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><p class="a">Claude is an AI you can talk to, a bit like ChatGPT. You write to it in plain words, and it helps you write, plan and learn. That's all you need to know to start.</p></details>
+        <details><summary>Is it really free?<span class="pm" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><p class="a">Yes. Every guide here is free, with no sign-up. Claude itself has a free plan. Working with your own files and with Claude Code needs a paid Claude plan, and the page tells you when.</p></details>
+        <details><summary>Do I need to know how to code?<span class="pm" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><p class="a">No. I don't either. You copy, paste, and read what happens.</p></details>
+        <details><summary>Is it in Hebrew?<span class="pm" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><p class="a">Yes. The Setup Kit and its lessons come in English and Hebrew. Claude itself also reads and writes Hebrew. The blog is in English for now.</p></details>
+        <details><summary>Mac or Windows?<span class="pm" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><p class="a">Both work.</p></details>
+        <details><summary>Is this made by Anthropic?<span class="pm" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><p class="a">No. Anthropic makes Claude. This is my own site. I just use Claude a lot.</p></details>
+        <details><summary>I'm stuck. What now?<span class="pm" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><p class="a">That's normal, and it happens to me too. Take a break, try once more, or <a href="mailto:itsarisouss@gmail.com">write to me</a> and I'll help.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Say hi -->
+  <section id="hi" aria-labelledby="hi-title" style="padding-block-start: 0">
+    <div class="wrap">
+      <div class="sayhi reveal">
+        <span class="eyebrow">Stay in touch</span>
+        <h2 id="hi-title">Say hi. <span class="soft">I read it.</span></h2>
+        <p>A question, an idea, or something here that isn't clear? Tell me. If you get stuck, that's normal.</p>
+        <div class="btns">
+          <a class="btn btn-main" href="mailto:itsarisouss@gmail.com">Send Ari an email
+            <span class="dot" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+          <a class="btn btn-soft" href="https://www.instagram.com/itsarisouss/">Instagram @itsarisouss</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <p>Made by Ari, with Claude. Not made by Anthropic.</p>
+    <div class="links">
+      <a href="https://arisouss.github.io/claude-setup-kit/">Setup Kit</a>
+      <a href="https://arisouss.github.io/blog/">Blog</a>
+      <a href="https://www.instagram.com/itsarisouss/">Instagram</a>
+      <a href="he/" lang="he" hreflang="he">עברית</a>
+    </div>
+  </div>
+</footer>
+
 <script>
-/* The loop is silent and small. If the phone asks for less motion, show the still picture instead. */
-(function(){var v=document.getElementById('heroLoop');if(!v)return;
-  if(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches){v.removeAttribute('autoplay');v.pause();return}
-  var p=v.play();if(p&&p.catch)p.catch(function(){});})();
+  document.documentElement.classList.add('js');
+
+  // Mobile menu
+  var btn = document.querySelector('.menu-btn');
+  var panel = document.getElementById('menu');
+  btn.addEventListener('click', function () {
+    var open = panel.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.textContent = open ? 'Close' : 'Menu';
+  });
+
+  // Step rail: one step open at a time
+  var steps = document.querySelectorAll('#rail .step');
+  steps.forEach(function (step) {
+    step.querySelector('.step-btn').addEventListener('click', function () {
+      steps.forEach(function (s) {
+        var on = s === step;
+        s.classList.toggle('active', on);
+        s.querySelector('.step-btn').setAttribute('aria-expanded', on ? 'true' : 'false');
+      });
+    });
+  });
+
+  // Headline: words settle in one after the other
+  (function () {
+    var h = document.querySelector('.hero h1');
+    if (!h) return;
+    h.setAttribute('aria-label', h.textContent.replace(/\s+/g, ' ').trim());
+    var n = 0;
+    (function split(node) {
+      Array.prototype.slice.call(node.childNodes).forEach(function (c) {
+        if (c.nodeType === 3) {
+          var frag = document.createDocumentFragment();
+          c.textContent.split(/(\s+)/).forEach(function (part) {
+            if (!part) return;
+            if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(' ')); return; }
+            var sp = document.createElement('span');
+            sp.className = 'w'; sp.style.setProperty('--w', n++); sp.textContent = part;
+            frag.appendChild(sp);
+          });
+          node.replaceChild(frag, c);
+        } else if (c.nodeType === 1) { split(c); }
+      });
+    })(h);
+    requestAnimationFrame(function () { requestAnimationFrame(function () { h.classList.add('go'); }); });
+  })();
+
+  // Photo panel: the soft light follows the pointer a little (desktop only)
+  (function () {
+    var p = document.querySelector('.photo');
+    if (!p || !matchMedia('(hover: hover) and (pointer: fine)').matches || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    window.addEventListener('pointermove', function (e) {
+      p.style.setProperty('--mx', (e.clientX / innerWidth - .5) * 2);
+      p.style.setProperty('--my', (e.clientY / innerHeight - .5) * 2);
+    }, { passive: true });
+  })();
+
+  // Soft reveal on scroll
+  var items = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    items.forEach(function (el) { io.observe(el); });
+  } else {
+    items.forEach(function (el) { el.classList.add('in'); });
+  }
 </script>
-</body></html>
+</body>
+</html>

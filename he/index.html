@@ -1,0 +1,940 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claude (קלוד) בעברית למתחילים, בחינם | ארי סוסן</title>
+<meta name="description" content="מדריכים חינמיים ונעימים למתחילים ב-Claude (קלוד), בעברית ובאנגלית. בלי הרשמה. צעד קטן אחד בכל פעם.">
+<link rel="canonical" href="https://arisouss.github.io/he/">
+<link rel="alternate" hreflang="en" href="https://arisouss.github.io/">
+<link rel="alternate" hreflang="he" href="https://arisouss.github.io/he/">
+<link rel="alternate" hreflang="x-default" href="https://arisouss.github.io/">
+<meta name="google-site-verification" content="FGV0SZKIfVhJlfP67Uf-0g4DDACg_czVFtulHu_BlZg">
+<meta property="og:title" content="לומדים Claude בעדינות, צעד קטן אחד בכל פעם.">
+<meta property="og:description" content="מדריכים חינמיים למתחילים ב-Claude, בעברית ובאנגלית. בלי הרשמה.">
+<meta property="og:locale" content="he_IL">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://arisouss.github.io/he/">
+<meta property="og:image" content="https://arisouss.github.io/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FAF7F0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%234F6B55'/%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Ari Soussan","alternateName":"itsarisouss","url":"https://arisouss.github.io/","description":"מדריכים חינמיים למתחילים ב-Claude, בעברית ובאנגלית. בלי הרשמה.","inLanguage":["en","he"]},{"@type":"Person","name":"Ari Soussan","alternateName":"itsarisouss","url":"https://arisouss.github.io/","sameAs":["https://www.instagram.com/itsarisouss/","https://github.com/arisouss"]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;500&family=Heebo:wght@400;500;600&family=Playpen+Sans+Hebrew:wght@500;600&family=Fraunces:opsz,wght@9..144,300;9..144,400&family=DM+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #FAF7F0;
+    --cream-2: #F3EEE3;
+    --paper: #FFFDF8;
+    --sage: #7E9C82;
+    --sage-mid: #5F7D64;
+    --sage-deep: #4F6B55;
+    --sage-ink: #3F5845;
+    --sage-tint: #E7EEE3;
+    --sage-mist: #D5E0D2;
+    --ink: #2B2722;
+    --ink-soft: #615A50;
+    --line: #E3DDD0;
+    --radius: 24px;
+    --serif: "Fraunces", Georgia, "Times New Roman", serif;
+    --sans: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --mono: "DM Mono", ui-monospace, Menlo, monospace;
+    --gutter: 16px;
+    --ease: cubic-bezier(.22,.61,.36,1);
+  }
+  @media (min-width: 720px) { :root { --gutter: 32px; } }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--cream);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 17px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  img, svg { display: block; max-width: 100%; }
+  a { color: inherit; }
+  :focus-visible { outline: 2px solid var(--sage-deep); outline-offset: 3px; border-radius: 8px; }
+
+  .wrap { max-width: 1120px; margin-inline: auto; padding-inline: var(--gutter); }
+
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-family: var(--mono); font-size: 13px; letter-spacing: .04em;
+    color: var(--sage-ink); text-transform: lowercase;
+  }
+  .eyebrow::before {
+    content: ""; inline-size: 7px; block-size: 7px; border-radius: 50%;
+    background: var(--sage);
+  }
+
+  h1, h2, h3 { font-family: var(--serif); font-weight: 300; letter-spacing: -0.03em; margin: 0; color: var(--ink); }
+  h2 { font-size: clamp(30px, 4.2vw, 44px); line-height: 1.12; margin-block: 12px 14px; }
+  h2 .soft, h1 .soft { color: var(--sage-mid); font-style: italic; }
+  p { margin: 0; }
+  .lead { color: var(--ink-soft); font-size: 18px; max-inline-size: 36em; }
+
+  /* ---------- Header ---------- */
+  header.site {
+    position: sticky; inset-block-start: 0; z-index: 20;
+    background: rgba(250, 247, 240, .82);
+    -webkit-backdrop-filter: blur(14px) saturate(1.3);
+    backdrop-filter: blur(14px) saturate(1.3);
+    border-block-end: 1px solid rgba(227, 221, 208, .7);
+  }
+  .bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-block-size: 68px; }
+  .logo {
+    font-family: var(--serif); font-size: 22px; font-weight: 400; letter-spacing: -0.02em;
+    text-decoration: none; display: inline-flex; align-items: center; gap: 10px;
+    min-block-size: 44px; white-space: nowrap;
+  }
+  @media (max-width: 420px) { .logo { font-size: 19px; gap: 8px; } .logo-mark { inline-size: 24px; block-size: 24px; } .lang a { min-inline-size: 40px; } }
+  .logo-mark {
+    inline-size: 28px; block-size: 28px; border-radius: 50%;
+    background: radial-gradient(circle at 35% 35%, #A9C0A8, var(--sage-deep));
+    box-shadow: inset 0 0 0 1px rgba(255,255,255,.4);
+  }
+  .pill-nav {
+    display: none; align-items: center; gap: 2px; padding: 5px;
+    border: 1px solid var(--line); border-radius: 999px;
+    background: rgba(255, 253, 248, .7);
+    -webkit-backdrop-filter: blur(18px) saturate(1.4);
+    backdrop-filter: blur(18px) saturate(1.4);
+  }
+  .pill-nav a {
+    text-decoration: none; font-size: 15px; font-weight: 500; color: var(--ink);
+    padding-block: 9px; padding-inline: 16px; border-radius: 999px;
+    min-block-size: 44px; display: inline-flex; align-items: center; gap: 8px;
+    transition: background .3s var(--ease);
+  }
+  .pill-nav a:hover { background: var(--sage-tint); }
+  .pill-nav a.here { background: var(--sage-tint); color: var(--sage-ink); }
+  .tag-new {
+    font-family: var(--mono); font-size: 11px; padding: 1px 7px; border-radius: 999px;
+    background: var(--sage-deep); color: var(--cream);
+  }
+  .bar-end { display: flex; align-items: center; gap: 6px; }
+  .lang {
+    font-family: var(--mono); font-size: 13px; color: var(--ink-soft);
+    display: inline-flex; align-items: center; gap: 4px;
+  }
+  .lang a { text-decoration: none; min-block-size: 44px; min-inline-size: 44px; display: inline-flex; align-items: center; justify-content: center; border-radius: 10px; }
+  .lang a[aria-current] { color: var(--sage-ink); font-weight: 500; }
+  .lang a:hover { background: var(--sage-tint); }
+  .lang .he { font-family: var(--sans); font-size: 15px; }
+
+  .menu-btn {
+    min-block-size: 44px; min-inline-size: 44px; padding-inline: 14px;
+    border: 1px solid var(--line); background: var(--paper); color: var(--ink);
+    border-radius: 999px; font: 500 15px var(--sans); cursor: pointer;
+  }
+  .menu-panel { display: none; padding-block: 4px 16px; }
+  .menu-panel.open { display: block; }
+  .menu-panel a {
+    display: flex; align-items: center; justify-content: space-between;
+    min-block-size: 52px; padding-inline: 16px; text-decoration: none; font-weight: 500;
+    border-radius: 16px;
+  }
+  .menu-panel a:hover { background: var(--sage-tint); }
+
+  @media (min-width: 860px) {
+    .pill-nav { display: inline-flex; }
+    .menu-btn, .menu-panel, .menu-panel.open { display: none; }
+  }
+
+  /* ---------- Hero ---------- */
+  .hero { padding-block: 32px 8px; }
+  .hero-grid { display: grid; gap: 36px; align-items: center; }
+  @media (min-width: 960px) {
+    .hero { padding-block: 72px 24px; }
+    .hero-grid { grid-template-columns: 1.15fr .85fr; gap: 56px; }
+  }
+  .hero h1 {
+    font-size: clamp(40px, 6vw, 66px); line-height: 1.04; margin-block: 18px 20px;
+  }
+  .hero .sub { color: var(--ink-soft); font-size: 19px; max-inline-size: 30em; }
+
+  .btns { display: flex; flex-wrap: wrap; gap: 12px; margin-block-start: 30px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 12px; text-decoration: none;
+    min-block-size: 52px; border-radius: 999px; font-weight: 600; font-size: 16px;
+    transition: background .35s var(--ease), border-color .35s var(--ease), transform .35s var(--ease);
+  }
+  .btn-main {
+    background: var(--sage-deep); color: var(--cream);
+    padding-block: 6px; padding-inline: 24px 6px;
+  }
+  .btn-main:hover { background: var(--sage-ink); }
+  .btn-main .dot {
+    inline-size: 40px; block-size: 40px; border-radius: 50%;
+    background: var(--cream); color: var(--sage-deep);
+    display: inline-flex; align-items: center; justify-content: center;
+  }
+  .btn-main .dot svg { transition: transform .4s var(--ease); }
+  .btn-main:hover .dot svg { transform: translateX(3px); }
+  [dir="rtl"] .btn-main .dot svg { transform: scaleX(-1); }
+  .btn-soft {
+    padding-inline: 22px; border: 1px solid var(--line); background: var(--paper); color: var(--ink);
+  }
+  .btn-soft:hover { border-color: var(--sage); }
+
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-block-start: 26px; padding: 0; list-style: none; }
+  .chip {
+    display: inline-flex; align-items: center; gap: 7px;
+    font-family: var(--mono); font-size: 13px; color: var(--sage-ink);
+    background: var(--sage-tint); border: 1px solid var(--sage-mist);
+    padding-block: 6px; padding-inline: 10px 12px; border-radius: 999px;
+  }
+  .chip svg { flex: none; }
+
+  /* Photo placeholder: soft living panel */
+  .photo {
+    position: relative; overflow: hidden;
+    border-radius: var(--radius); border: 1px solid var(--sage-mist);
+    aspect-ratio: 4 / 5; max-block-size: 520px; inline-size: 100%;
+    background: linear-gradient(160deg, #EEF3EA, #E2EBDD 50%, #F4EFE2);
+    display: grid; place-items: center; text-align: center;
+  }
+  @media (max-width: 959px) { .photo { aspect-ratio: 5 / 4; } }
+  .photo::before {
+    content: ""; position: absolute; inset: -30%;
+    background:
+      radial-gradient(40% 40% at 30% 30%, rgba(126,156,130,.38), transparent 70%),
+      radial-gradient(45% 45% at 75% 70%, rgba(214,200,168,.45), transparent 70%),
+      radial-gradient(30% 30% at 70% 20%, rgba(255,255,255,.7), transparent 70%);
+    animation: drift 22s ease-in-out infinite alternate;
+  }
+  .photo::after {
+    content: ""; position: absolute; inset: 0; opacity: .18; mix-blend-mode: multiply;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E");
+  }
+  @keyframes drift {
+    from { transform: translate(0, 0) rotate(0deg); }
+    to { transform: translate(6%, -4%) rotate(8deg); }
+  }
+  .photo-note {
+    position: relative; z-index: 1; margin: 24px;
+    padding-block: 18px; padding-inline: 22px;
+    border: 1.5px dashed var(--sage); border-radius: 18px;
+    background: rgba(255, 253, 248, .75);
+    color: var(--sage-ink); font-size: 15px; max-inline-size: 300px;
+  }
+  .photo-note strong { display: block; font-family: var(--serif); font-weight: 400; font-size: 20px; color: var(--ink); margin-block-end: 4px; }
+
+  /* Hero fade-up, one after the other */
+  .rise { opacity: 0; transform: translateY(14px); animation: rise .9s var(--ease) forwards; animation-delay: calc(var(--i, 0) * 110ms + 120ms); }
+  @keyframes rise { to { opacity: 1; transform: none; } }
+
+  /* ---------- Sections ---------- */
+  section { padding-block: 56px; }
+  @media (min-width: 960px) { section { padding-block: 88px; } }
+
+  /* Why */
+  .why {
+    background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius);
+    padding-block: 36px; padding-inline: 24px;
+  }
+  @media (min-width: 960px) { .why { padding-block: 64px; padding-inline: 64px; } }
+  .why-lines { list-style: none; padding: 0; margin: 22px 0 0; display: grid; gap: 18px; }
+  @media (min-width: 960px) { .why-lines { grid-template-columns: repeat(3, 1fr); gap: 32px; } }
+  .why-lines li { border-block-start: 1px solid var(--line); padding-block-start: 16px; }
+  .why-lines .n { font-family: var(--mono); font-size: 13px; color: var(--sage-deep); display: block; margin-block-end: 6px; }
+  .why-lines p { font-family: var(--serif); font-size: 22px; line-height: 1.35; font-weight: 300; letter-spacing: -0.01em; }
+
+  /* Portals (bento) */
+  .portals { display: grid; gap: 16px; margin-block-start: 32px; }
+  @media (min-width: 720px) { .portals { grid-template-columns: repeat(2, 1fr); } }
+  @media (min-width: 1040px) {
+    .portals { grid-template-columns: repeat(3, 1fr); }
+    .span-2 { grid-column: span 2; }
+  }
+  .card {
+    position: relative; display: flex; flex-direction: column; gap: 10px;
+    background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 26px; text-decoration: none; color: var(--ink);
+    transition: border-color .4s var(--ease), transform .4s var(--ease), background .4s var(--ease);
+    min-block-size: 200px;
+  }
+  a.card:hover { border-color: var(--sage); transform: translateY(-3px); }
+  .card h3 { font-size: 27px; line-height: 1.15; }
+  .card p { color: var(--ink-soft); }
+  .card .go {
+    margin-block-start: auto; display: inline-flex; align-items: center; gap: 8px;
+    font-weight: 600; font-size: 15px; color: var(--sage-deep);
+  }
+  .card .go svg { transition: transform .4s var(--ease); }
+  a.card:hover .go svg { transform: translateX(3px); }
+  .status {
+    align-self: flex-start; font-family: var(--mono); font-size: 12px;
+    padding-block: 3px; padding-inline: 9px; border-radius: 999px;
+    background: var(--sage-tint); color: var(--sage-ink); border: 1px solid var(--sage-mist);
+  }
+  .status.soon { background: var(--cream-2); color: var(--ink-soft); border-color: var(--line); }
+  .card.soon { background: transparent; border-style: dashed; }
+
+  .card.feature { gap: 20px; }
+  @media (min-width: 720px) { .card.feature { flex-direction: row; align-items: stretch; } }
+  .card.feature .text { display: flex; flex-direction: column; gap: 10px; flex: 1; }
+  .card.feature h3 { font-size: 32px; }
+  .inner {
+    flex: 1; border-radius: 18px; background: linear-gradient(170deg, var(--sage-tint), #F1EEE3);
+    border: 1px solid var(--sage-mist); padding: 18px; display: grid; gap: 10px; align-content: center;
+  }
+  .mini {
+    display: flex; align-items: center; gap: 10px; background: var(--paper);
+    border: 1px solid var(--line); border-radius: 14px; padding-block: 10px; padding-inline: 12px;
+    font-size: 15px;
+  }
+  .mini .tick {
+    flex: none; inline-size: 22px; block-size: 22px; border-radius: 50%;
+    background: var(--sage-deep); color: var(--cream); display: grid; place-items: center;
+  }
+  .mini.todo .tick { background: transparent; border: 1.5px solid var(--sage); }
+  .mini.todo { color: var(--ink-soft); }
+
+  /* Mix: handwritten note (from D) */
+  .btns { align-items: flex-start; }
+  .start { display: flex; flex-direction: column; align-items: flex-start; }
+  .note {
+    display: flex; align-items: flex-start; gap: 4px; margin: 0;
+    margin-block-start: 4px; margin-inline-start: 28px;
+    font-family: "Caveat", cursive; font-size: 25px; font-weight: 700; line-height: 1.1;
+    color: var(--sage-deep);
+  }
+  .note svg { flex: none; }
+  .note span { padding-block-start: 16px; }
+  [dir="rtl"] .flip-rtl { transform: scaleX(-1); }
+  @media (min-width: 560px) {
+    .btns { margin-block-end: 64px; }
+    .start { position: relative; }
+    .note { position: absolute; inset-block-start: 100%; inset-inline-start: 0; white-space: nowrap; }
+    .btns + .chips { margin-block-start: 0; }
+  }
+  .card.feature .facts { display: flex; flex-wrap: wrap; gap: 6px; margin-block: 6px 14px; padding: 0; list-style: none; }
+  .card.feature .facts li {
+    font-family: var(--mono); font-size: 12px; padding-block: 4px; padding-inline: 10px; border-radius: 999px;
+    background: var(--sage-tint); color: var(--sage-ink); border: 1px solid var(--sage-mist);
+  }
+
+  /* Mix: a small picture inside each card (from C) */
+  .card.has-pic .go { margin-block-start: 2px; }
+  .pic {
+    margin-block-start: auto; border-radius: 16px; padding: 12px;
+    background: linear-gradient(170deg, var(--sage-tint), #F1EEE3);
+    border: 1px solid var(--sage-mist); display: grid; gap: 7px;
+    transition: background .4s var(--ease);
+  }
+  .card.has-pic > p { margin-block-end: 4px; }
+  .card.has-pic .go { margin-block-end: 12px; }
+  .pic .row {
+    display: flex; align-items: center; gap: 9px; background: var(--paper);
+    border: 1px solid var(--line); border-radius: 11px; padding-block: 7px; padding-inline: 10px;
+    font-size: 14px; color: var(--ink);
+  }
+  .pic .num {
+    flex: none; inline-size: 20px; block-size: 20px; border-radius: 50%; display: grid; place-items: center;
+    font-family: var(--mono); font-size: 11px; background: var(--sage-tint); color: var(--sage-ink);
+    border: 1px solid var(--sage-mist);
+  }
+  .pic .row:first-child .num { background: var(--sage-deep); color: var(--cream); border-color: var(--sage-deep); }
+  .pic.page { background: linear-gradient(170deg, #F4F0E4, var(--sage-tint)); }
+  .pic .sheet { background: var(--paper); border: 1px solid var(--line); border-radius: 11px; padding: 12px; display: grid; gap: 7px; }
+  .pic .ln { block-size: 7px; border-radius: 99px; background: var(--sage-mist); }
+  .pic .ln.t { inline-size: 55%; background: var(--sage); block-size: 9px; }
+  .pic .ln.s { inline-size: 80%; }
+  .pic .ln.xs { inline-size: 62%; }
+  .pic.reel { grid-template-columns: auto 1fr; align-items: center; gap: 14px; padding-inline: 18px; }
+  .pic .phone {
+    inline-size: 46px; block-size: 78px; border-radius: 11px; border: 2px solid var(--paper);
+    background: linear-gradient(160deg, var(--sage), var(--sage-mist)); display: grid; place-items: center;
+    box-shadow: 0 0 0 1px var(--sage-mist);
+  }
+  .pic .play { inline-size: 22px; block-size: 22px; border-radius: 50%; background: var(--paper); color: var(--sage-deep); display: grid; place-items: center; }
+  .pic .bars { display: grid; gap: 7px; }
+  .pic .bars .ln:nth-child(2) { inline-size: 70%; background: #E6DCC6; }
+  .pic .bars .ln:nth-child(3) { inline-size: 85%; }
+  .pic.shelf { grid-template-columns: repeat(3, 1fr); background: transparent; border-style: dashed; border-color: var(--line); }
+  .pic .slot { block-size: 34px; border-radius: 10px; border: 1px dashed #CFC8B8; display: grid; place-items: center; color: #A9A294; }
+  a.card:hover .pic { background: linear-gradient(170deg, var(--sage-mist), #F1EEE3); }
+
+  /* ===== Full page additions (4 Dec 2026) ===== */
+  html { scroll-behavior: smooth; }
+  section[id], div[id="story"] { scroll-margin-block-start: 90px; }
+
+  /* headline words settle in softly, one after the other */
+  .js .hero h1 .w { display: inline-block; opacity: 0; transform: translateY(.5em); transition: opacity .7s var(--ease), transform .8s cubic-bezier(.34,1.4,.64,1); transition-delay: calc(var(--w) * 45ms + 200ms); }
+  .js .hero h1.go .w { opacity: 1; transform: none; }
+  .js .hero h1.rise { animation: none; opacity: 1; transform: none; }
+
+  /* the soft light in the photo panel follows the pointer a little */
+  .photo::before { translate: calc(var(--mx, 0) * 5%) calc(var(--my, 0) * 5%); transition: translate 1.2s var(--ease); }
+
+  /* Story */
+  .story { display: grid; gap: 28px; align-items: start; }
+  @media (min-width: 960px) { .story { grid-template-columns: 1.1fr .9fr; gap: 64px; } }
+  .story .prose { display: grid; gap: 16px; font-size: 18px; color: var(--ink-soft); max-inline-size: 34em; }
+  .story .prose strong { color: var(--ink); font-weight: 500; }
+  .story .more { display: inline-flex; align-items: center; gap: 8px; min-block-size: 44px; font-weight: 600; font-size: 15px; color: var(--sage-deep); text-decoration: none; }
+  .story .more:hover { text-decoration: underline; }
+  .quote {
+    position: relative; border-radius: var(--radius); padding-block: 32px; padding-inline: 30px;
+    background: linear-gradient(160deg, var(--sage-tint), #F3EFE3); border: 1px solid var(--sage-mist);
+  }
+  .quote p { font-family: var(--serif); font-weight: 300; font-style: italic; font-size: clamp(26px, 3vw, 34px); line-height: 1.2; letter-spacing: -0.02em; color: var(--sage-ink); }
+  .quote .by { display: block; margin-block-start: 16px; font-family: var(--mono); font-size: 13px; color: var(--ink-soft); }
+  .quote ul { margin-block: 22px 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+  .quote li { display: flex; gap: 10px; align-items: flex-start; font-size: 15.5px; color: var(--ink); }
+  .quote li svg { flex: none; margin-block-start: 4px; color: var(--sage-deep); }
+
+  /* FAQ */
+  .faq-grid { display: grid; gap: 28px; }
+  @media (min-width: 960px) { .faq-grid { grid-template-columns: .8fr 1.2fr; gap: 64px; align-items: start; } }
+  .faq { display: grid; gap: 10px; }
+  .faq details { background: var(--paper); border: 1px solid var(--line); border-radius: 18px; transition: border-color .4s var(--ease); }
+  .faq details[open], .faq details:hover { border-color: var(--sage); }
+  .faq summary {
+    list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    min-block-size: 60px; padding-block: 14px; padding-inline: 20px;
+    font-family: var(--serif); font-size: 20px; font-weight: 400; letter-spacing: -0.01em; color: var(--ink);
+  }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary .pm { flex: none; inline-size: 28px; block-size: 28px; border-radius: 50%; background: var(--sage-tint); border: 1px solid var(--sage-mist); color: var(--sage-ink); display: grid; place-items: center; transition: transform .4s var(--ease), background .4s var(--ease); }
+  .faq details[open] summary .pm { transform: rotate(45deg); background: var(--sage-deep); color: var(--cream); border-color: var(--sage-deep); }
+  .faq .a { padding-block: 0 18px; padding-inline: 20px; color: var(--ink-soft); max-inline-size: 38em; }
+  .faq .a a { color: var(--sage-deep); font-weight: 500; }
+
+  /* Say hi */
+  .sayhi { text-align: center; border-radius: var(--radius); padding-block: 48px; padding-inline: 24px; background: linear-gradient(120deg, var(--sage-tint), #F3EFE3); border: 1px solid var(--sage-mist); }
+  .sayhi h2 { margin-block: 10px 10px; }
+  .sayhi p { color: var(--ink-soft); font-size: 18px; max-inline-size: 30em; margin-inline: auto; }
+  .sayhi .btns { justify-content: center; margin-block-end: 0; align-items: center; }
+  .foot .links { display: flex; flex-wrap: wrap; gap: 4px 20px; align-items: center; }
+  .btn .dot svg, .go svg, .more svg { transition: transform .4s var(--ease); }
+  [dir="rtl"] .btn .dot svg, [dir="rtl"] .go svg, [dir="rtl"] .more svg, [dir="rtl"] .menu-panel a > span[aria-hidden] { transform: scaleX(-1); }
+  [dir="rtl"] a.card:hover .go svg { transform: scaleX(-1) translateX(3px); }
+  .tag-lang { font-family: var(--mono); font-size: 11px; padding-block: 2px; padding-inline: 7px; border-radius: 999px; border: 1px solid var(--line); color: var(--ink-soft); background: var(--cream); margin-inline-start: 8px; vertical-align: middle; }
+
+  @media (prefers-reduced-motion: reduce) {
+    .js .hero h1 .w { opacity: 1; transform: none; }
+    .photo::before { translate: none; }
+  }
+
+  .news-form { display: flex; flex-wrap: wrap; gap: 8px; margin-block-start: 6px; }
+  .news-form label { inline-size: 100%; font-size: 14px; color: var(--ink-soft); }
+  .news-form input {
+    flex: 1 1 200px; min-block-size: 48px; padding-inline: 16px; border-radius: 999px;
+    border: 1px solid var(--line); background: var(--cream-2); color: var(--ink-soft);
+    font: 16px var(--sans);
+  }
+  .news-form button {
+    min-block-size: 48px; padding-inline: 20px; border-radius: 999px; border: 1px solid var(--line);
+    background: var(--cream-2); color: var(--ink-soft); font: 600 15px var(--sans);
+  }
+
+  /* How it works: step rail */
+  .how-grid { display: grid; gap: 28px; }
+  @media (min-width: 960px) { .how-grid { grid-template-columns: .9fr 1.1fr; gap: 64px; align-items: start; } }
+  .rail { list-style: none; margin: 0; padding: 0; position: relative; }
+  .rail::before {
+    content: ""; position: absolute; inset-block: 26px 26px; inset-inline-start: 21px;
+    inline-size: 1px; background: var(--sage-mist);
+  }
+  .step { position: relative; }
+  .step-btn {
+    inline-size: 100%; display: flex; align-items: center; gap: 18px;
+    background: none; border: 0; cursor: pointer; text-align: start; color: var(--ink);
+    padding-block: 10px; padding-inline: 0; min-block-size: 56px;
+    font: inherit;
+  }
+  .step-dot {
+    position: relative; z-index: 1; flex: none;
+    inline-size: 43px; block-size: 43px; border-radius: 50%;
+    display: grid; place-items: center;
+    background: var(--cream); border: 1px solid var(--sage-mist);
+    font-family: var(--mono); font-size: 14px; color: var(--sage-deep);
+    transition: background .4s var(--ease), color .4s var(--ease), border-color .4s var(--ease);
+  }
+  .step.active .step-dot { background: var(--sage-deep); color: var(--cream); border-color: var(--sage-deep); }
+  .step-title { font-family: var(--serif); font-size: 24px; font-weight: 300; letter-spacing: -0.02em; line-height: 1.2; }
+  .step:not(.active) .step-title { color: var(--ink-soft); }
+  .step-body {
+    display: grid; grid-template-rows: 0fr; transition: grid-template-rows .5s var(--ease);
+    padding-inline-start: 61px;
+  }
+  .step.active .step-body { grid-template-rows: 1fr; }
+  .step-body > div { overflow: hidden; }
+  .step-body p { color: var(--ink-soft); padding-block: 0 18px; max-inline-size: 30em; }
+  .step-body .time {
+    display: inline-block; margin-block-end: 18px; font-family: var(--mono); font-size: 12px;
+    color: var(--sage-ink); background: var(--sage-tint); border-radius: 999px; padding-block: 3px; padding-inline: 9px;
+  }
+
+  /* Blog strip */
+  .posts { display: grid; gap: 20px; margin-block-start: 32px; }
+  @media (min-width: 800px) { .posts { grid-template-columns: 1fr 1fr; } }
+  .post {
+    text-decoration: none; color: var(--ink); display: flex; flex-direction: column;
+    background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden;
+    transition: border-color .4s var(--ease), transform .4s var(--ease);
+  }
+  .post:hover { border-color: var(--sage); transform: translateY(-3px); }
+  .cover { position: relative; aspect-ratio: 16 / 8; overflow: hidden; }
+  .cover-1 { background: linear-gradient(150deg, #DCE6D7, #EEF1E6 55%, #F5EFE1); }
+  .cover-2 { background: linear-gradient(200deg, #E9E2D0, #EEF0E6 50%, #D3E0D0); }
+  .cover .frame {
+    position: absolute; inset-block: 22%; inline-size: 30%; border-radius: 14px;
+    background: rgba(255,253,248,.85); border: 1px solid rgba(79,107,85,.25);
+  }
+  .cover .frame.a { inset-inline-start: 16%; transform: rotate(-4deg); }
+  .cover .frame.b { inset-inline-start: 52%; transform: rotate(3deg); border: 1.5px solid var(--sage-deep); }
+  .cover .frame.b::after {
+    content: ""; position: absolute; inset-block-start: -11px; inset-inline-end: -11px;
+    inline-size: 26px; block-size: 26px; border-radius: 50%; background: var(--sage-deep);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23FAF7F0' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E");
+    background-size: 15px; background-repeat: no-repeat; background-position: center;
+  }
+  .cover .frame::before {
+    content: ""; position: absolute; inset-inline: 14%; inset-block-start: 18%; block-size: 8px; border-radius: 4px;
+    background: var(--sage-mist); box-shadow: 0 16px 0 var(--sage-mist), 0 32px 0 #E8E1D2;
+  }
+  .cover .hi {
+    position: absolute; inset-inline-start: 9%; inset-block-end: 4%;
+    font-family: var(--serif); font-style: italic; font-weight: 300; font-size: clamp(80px, 12vw, 130px);
+    line-height: 1; color: var(--sage-deep); letter-spacing: -0.04em;
+  }
+  .cover .sun {
+    position: absolute; inset-inline-end: 12%; inset-block-start: 18%;
+    inline-size: 28%; aspect-ratio: 1; border-radius: 50%;
+    background: radial-gradient(circle at 40% 40%, #FFFDF8, #E5D9BC);
+    box-shadow: 0 0 0 14px rgba(255,253,248,.35);
+  }
+  .post-body { padding: 24px; display: flex; flex-direction: column; gap: 10px; }
+  .post-date { font-family: var(--mono); font-size: 13px; color: var(--sage-ink); }
+  .post h3 { font-size: 24px; line-height: 1.25; }
+  .post p { color: var(--ink-soft); }
+
+  /* Stuck note */
+  .stuck {
+    display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px;
+    border-radius: var(--radius); padding-block: 28px; padding-inline: 28px;
+    background: linear-gradient(120deg, var(--sage-tint), #F3EFE3);
+    border: 1px solid var(--sage-mist);
+  }
+  .stuck p { font-family: var(--serif); font-size: 24px; font-weight: 300; letter-spacing: -0.02em; line-height: 1.3; }
+  .stuck p span { color: var(--sage-mid); font-style: italic; }
+
+  /* Footer */
+  footer { padding-block: 40px 56px; border-block-start: 1px solid var(--line); margin-block-start: 24px; }
+  .foot { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; color: var(--ink-soft); font-size: 15px; }
+  .foot a { min-block-size: 44px; display: inline-flex; align-items: center; color: var(--sage-deep); font-weight: 500; text-decoration: none; }
+  .foot a:hover { text-decoration: underline; }
+
+  /* Soft reveal on scroll */
+  .js .reveal { opacity: 0; transform: translateY(16px); transition: opacity 1s var(--ease), transform 1s var(--ease); }
+  .js .reveal.in { opacity: 1; transform: none; }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation: none !important; transition: none !important; }
+    .rise { opacity: 1; transform: none; }
+    .js .reveal { opacity: 1; transform: none; }
+  }
+
+  /* ===== Hebrew, right to left ===== */
+  :root {
+    --serif: "Frank Ruhl Libre", "Fraunces", "Times New Roman", serif;
+    --sans: "Heebo", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --mono: "Heebo", system-ui, sans-serif;
+  }
+  h1, h2, h3 { letter-spacing: -0.01em; }
+  h2 .soft, h1 .soft, .stuck p span, .quote p { font-style: normal; }
+  .hero h1 { line-height: 1.12; }
+  .logo { font-family: "Fraunces", Georgia, serif; }
+  .lang a[lang="en"] { font-family: "DM Mono", ui-monospace, monospace; }
+  .eyebrow, .status, .chip, .time, .post-date, .facts li, .quote .by { letter-spacing: 0; text-transform: none; }
+  .note { font-family: "Playpen Sans Hebrew", "Heebo", cursive; font-size: 18px; font-weight: 500; }
+  .note span { padding-block-start: 14px; }
+  .faq summary { font-weight: 500; }
+  .cover .hi { font-family: var(--serif); font-style: normal; }
+</style>
+<script type="application/ld+json" id="faq-ld">{"@context": "https://schema.org", "@type": "FAQPage", "inLanguage": "he", "mainEntity": [{"@type": "Question", "name": "מה זה Claude?", "acceptedAnswer": {"@type": "Answer", "text": "Claude הוא AI שאפשר לדבר איתו, קצת כמו ChatGPT. כותבים לו במילים פשוטות, והוא עוזר לכתוב, לתכנן וללמוד. זה כל מה שצריך לדעת כדי להתחיל."}}, {"@type": "Question", "name": "זה באמת בחינם?", "acceptedAnswer": {"@type": "Answer", "text": "כן. כל המדריכים כאן בחינם, בלי הרשמה. ל-Claude עצמו יש תוכנית חינמית. לעבודה עם הקבצים שלכם ועם Claude Code צריך מנוי Claude בתשלום, והעמוד אומר מתי."}}, {"@type": "Question", "name": "צריך לדעת לתכנת?", "acceptedAnswer": {"@type": "Answer", "text": "לא. גם אני לא יודע. מעתיקים, מדביקים, וקוראים מה קרה."}}, {"@type": "Question", "name": "יש את זה בעברית?", "acceptedAnswer": {"@type": "Answer", "text": "כן. ערכת ההתקנה והשיעורים שלה קיימים בעברית ובאנגלית. גם Claude עצמו קורא וכותב עברית. הבלוג בינתיים באנגלית."}}, {"@type": "Question", "name": "Mac או Windows?", "acceptedAnswer": {"@type": "Answer", "text": "שניהם עובדים."}}, {"@type": "Question", "name": "האתר הזה של Anthropic?", "acceptedAnswer": {"@type": "Answer", "text": "לא. Anthropic היא החברה שבנתה את Claude. זה האתר הפרטי שלי. אני פשוט משתמש ב-Claude הרבה."}}, {"@type": "Question", "name": "נתקעתי. מה עכשיו?", "acceptedAnswer": {"@type": "Answer", "text": "זה רגיל, וזה קורה גם לי. קחו הפסקה, נסו שוב, או כתבו לי ואעזור."}}]}</script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap">
+    <div class="bar">
+      <a class="logo" href="#top" aria-label="Ari Soussan, דף הבית"><span class="logo-mark" aria-hidden="true"></span>Ari Soussan</a>
+      <nav class="pill-nav" aria-label="ראשי">
+        <a class="here" href="https://arisouss.github.io/claude-setup-kit/he/Claude-Cowork-Setup.html">ערכת ההתקנה</a>
+        <a href="https://arisouss.github.io/claude-setup-kit/he/AI-Bootcamp.html">שיעורים</a>
+        <a href="https://arisouss.github.io/blog/">בלוג</a>
+        <a href="https://arisouss.github.io/reel-kit/">Reel kit <span class="tag-new">חדש</span></a>
+      </nav>
+      <div class="bar-end">
+        <span class="lang"><a href="../" lang="en" hreflang="en">EN</a><span aria-hidden="true">|</span><a class="he" href="./" aria-current="true" lang="he" hreflang="he">עברית</a></span>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">תפריט</button>
+      </div>
+    </div>
+    <div class="menu-panel" id="menu">
+      <a href="https://arisouss.github.io/claude-setup-kit/he/Claude-Cowork-Setup.html">ערכת ההתקנה <span aria-hidden="true">&larr;</span></a>
+      <a href="https://arisouss.github.io/claude-setup-kit/he/AI-Bootcamp.html">שיעורים <span aria-hidden="true">&larr;</span></a>
+      <a href="https://arisouss.github.io/blog/">בלוג <span aria-hidden="true">&larr;</span></a>
+      <a href="https://arisouss.github.io/reel-kit/">Reel kit <span class="tag-new">חדש</span></a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow rise" style="--i:0">Claude למתחילים, בעברית ובאנגלית</span>
+        <h1 class="rise" style="--i:1">לומדים AI בעדינות, <span class="soft">צעד קטן אחד בכל פעם.</span></h1>
+        <p class="sub rise" style="--i:2">אני ארי. אני איש שיווק עם עבודה משרדית רגילה, לא מתכנת. למדתי את Claude לאט, ואני משתף כל צעד כדי שתוכלו להעתיק.</p>
+        <div class="btns rise" style="--i:3">
+          <div class="start">
+          <a class="btn btn-main" href="https://arisouss.github.io/claude-setup-kit/he/Claude-Cowork-Setup.html">מתחילים כאן, בחינם
+            <span class="dot" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+            <p class="note" aria-hidden="true">
+              <svg class="flip-rtl" width="34" height="38" viewBox="0 0 34 38" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M28 34 C 12 32, 6 22, 10 6"/><path d="M4 11 L10 4 L15 11"/></svg>
+              <span>מתחילים כאן, זה החלק הקל</span>
+            </p>
+          </div>
+          <a class="btn btn-soft" href="#story">הסיפור שלי</a>
+        </div>
+        <ul class="chips rise" style="--i:4" aria-label="מה מחכה לכם">
+          <li class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>בחינם</li>
+          <li class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>בלי הרשמה</li>
+          <li class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>עברית ואנגלית</li>
+          <li class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>צעד קטן אחד בכל פעם</li>
+        </ul>
+      </div>
+      <div class="photo rise" style="--i:3" aria-hidden="true"></div>
+    </div>
+  </div>
+
+  <!-- Why this exists -->
+  <section aria-labelledby="why-title">
+    <div class="wrap">
+      <div class="why reveal">
+        <span class="eyebrow">למה זה קיים</span>
+        <h2 id="why-title">AI צריך להרגיש <span class="soft">נעים, לא מפחיד.</span></h2>
+        <ul class="why-lines">
+          <li><span class="n">01</span><p>לכולם יש היום את אותו AI.</p></li>
+          <li><span class="n">02</span><p>ללמוד להשתמש בו צריך להיות בחינם, ובשפה שלכם.</p></li>
+          <li><span class="n">03</span><p>גם אני עדיין לומד. אספר לכם מה עבד, ומה לא.</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portals -->
+  <section aria-labelledby="portals-title" style="padding-block-start: 0">
+    <div class="wrap">
+      <div class="reveal">
+        <span class="eyebrow">לאן הולכים</span>
+        <h2 id="portals-title">בוחרים דלת. <span class="soft">כל דלת בסדר.</span></h2>
+        <p class="lead">חדשים כאן? ערכת ההתקנה היא הצעד הראשון הכי טוב.</p>
+      </div>
+
+      <div class="portals">
+        <a class="card feature span-2 reveal" href="https://arisouss.github.io/claude-setup-kit/he/Claude-Cowork-Setup.html">
+          <div class="text">
+            <span class="status">מתחילים כאן</span>
+            <h3>ערכת ההתקנה</h3>
+            <p>מגדירים את Claude פעם אחת. הוא זוכר מי אתם.</p>
+            <ul class="facts" aria-label="טוב לדעת"><li>בערך 40 דקות</li><li>14 צעדים קטנים</li><li>Mac או Windows</li></ul>
+            <span class="go">לערכת ההתקנה <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </div>
+          <div class="inner" aria-hidden="true">
+            <div class="mini"><span class="tick"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>מספרים ל-Claude קצת על עצמכם</div>
+            <div class="mini"><span class="tick"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>שומרים פעם אחת</div>
+            <div class="mini todo"><span class="tick"></span>בפעם הבאה הוא כבר מכיר אתכם</div>
+          </div>
+        </a>
+
+        <a class="card has-pic reveal" href="https://arisouss.github.io/claude-setup-kit/he/Claude-Code.html">
+          <span class="status">שיעורים</span>
+          <h3>Claude Code, צעדים ראשונים</h3>
+          <p>נותנים ל-Claude לעזור עם הקבצים שלכם. צעדים ראשונים, בהסבר איטי.</p>
+          <span class="go">לצעד הראשון <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <div class="pic" aria-hidden="true">
+            <div class="row"><span class="num">1</span>מורידים את תיקיית הפתיחה</div>
+            <div class="row"><span class="num">2</span>פותחים את התיקייה</div>
+            <div class="row"><span class="num">3</span>כותבים שורה אחת</div>
+          </div>
+        </a>
+
+        <a class="card has-pic reveal" href="https://arisouss.github.io/claude-setup-kit/he/AI-Bootcamp.html">
+          <span class="status">שיעורים קצרים</span>
+          <h3>היסודות</h3>
+          <p>12 שיעורים קצרים על איך Claude באמת עובד, במילים פשוטות.</p>
+          <span class="go">להציץ <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <div class="pic" aria-hidden="true">
+            <div class="row"><span class="num">1</span>מה זה בעצם Claude?</div>
+            <div class="row"><span class="num">2</span>האפליקציה או הדפדפן?</div>
+            <div class="row"><span class="num">3</span>איך Claude זוכר</div>
+          </div>
+        </a>
+
+        <a class="card has-pic reveal" href="https://arisouss.github.io/blog/">
+          <span class="status">בלוג</span>
+          <h3>בלוג<span class="tag-lang">באנגלית</span></h3>
+          <p>רשימות קצרות וכנות על מה שניסיתי ומה שלמדתי.</p>
+          <span class="go">לבלוג <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <div class="pic page" aria-hidden="true">
+            <div class="sheet"><span class="ln t"></span><span class="ln"></span><span class="ln s"></span><span class="ln xs"></span></div>
+          </div>
+        </a>
+
+        <a class="card has-pic reveal" href="https://arisouss.github.io/reel-kit/">
+          <span class="status">חדש</span>
+          <h3>Reel kit<span class="tag-lang">באנגלית</span></h3>
+          <p>עורכים סרטונים קצרים עם Claude.</p>
+          <span class="go">ל-Reel kit <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <div class="pic reel" aria-hidden="true">
+            <div class="phone"><span class="play"><svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4l14 8-14 8z"/></svg></span></div>
+            <div class="bars"><span class="ln"></span><span class="ln"></span><span class="ln"></span></div>
+          </div>
+        </a>
+
+        <div class="card soon reveal">
+          <span class="status soon">בקרוב</span>
+          <h3>ספריית הסקילים</h3>
+          <p>עוזרים מוכנים שאפשר להוסיף ל-Claude.</p>
+          <div class="pic shelf" aria-hidden="true">
+            <span class="slot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+            <span class="slot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+            <span class="slot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+            <span class="slot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+            <span class="slot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+            <span class="slot"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+          </div>
+        </div>
+
+        <div class="card soon span-2 reveal">
+          <span class="status soon">בקרוב</span>
+          <h3>ניוזלטר</h3>
+          <p>מייל אחד, נעים, כשיש משהו חדש. לא יותר.</p>
+          <form class="news-form" onsubmit="return false" aria-label="ניוזלטר, בקרוב">
+            <label for="news-email">המייל שלכם (עוד לא פתוח)</label>
+            <input id="news-email" type="email" disabled>
+            <button type="button" disabled>בקרוב</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section aria-labelledby="how-title" style="padding-block-start: 0">
+    <div class="wrap how-grid">
+      <div class="reveal">
+        <span class="eyebrow">איך זה עובד</span>
+        <h2 id="how-title">שלושה צעדים. <span class="soft">בלי לחץ.</span></h2>
+        <p class="lead">לא צריך לדעת שום דבר מראש. לחצו על צעד כדי לקרוא.</p>
+      </div>
+      <ol class="rail reveal" id="rail">
+        <li class="step active">
+          <button class="step-btn" type="button" aria-expanded="true" aria-controls="s1"><span class="step-dot">1</span><span class="step-title">בוחרים צעד קטן אחד</span></button>
+          <div class="step-body" id="s1"><div><p>כל צעד קצר ועומד בפני עצמו. אפשר אחד היום, או אחד בשבוע.</p><span class="time">10 עד 15 דקות</span></div></div>
+        </li>
+        <li class="step">
+          <button class="step-btn" type="button" aria-expanded="false" aria-controls="s2"><span class="step-dot">2</span><span class="step-title">עושים אותו במחשב שלכם</span></button>
+          <div class="step-body" id="s2"><div><p>מעתיקים, מדביקים, וזהו. משהו נראה מוזר? זה רגיל. נסו שוב, או כתבו לי.</p><span class="time">העתק והדבק</span></div></div>
+        </li>
+        <li class="step">
+          <button class="step-btn" type="button" aria-expanded="false" aria-controls="s3"><span class="step-dot">3</span><span class="step-title">מה שבניתם נשאר שלכם</span></button>
+          <div class="step-body" id="s3"><div><p>זה נשאר אצלכם. בפעם הבאה שתפתחו את Claude, הוא כבר יכיר אתכם קצת יותר.</p><span class="time">שלכם לתמיד</span></div></div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section id="story" aria-labelledby="story-title" style="padding-block-start: 0">
+    <div class="wrap story">
+      <div class="reveal">
+        <span class="eyebrow">מי עומד מאחורי זה</span>
+        <h2 id="story-title">היי, אני ארי. <span class="soft">גם אני לומד.</span></h2>
+        <div class="prose">
+          <p>יש לי עבודה משרדית רגילה, בשיווק. <strong>אני לא מתכנת, ואני לא גאון.</strong></p>
+          <p>הדרך שלי ללמוד פשוטה. אני שואל את Claude. אחר כך אני מבקש שיסביר לי כאילו אני בן חמש. ואז אני שואל שוב, עד שזה מתיישב.</p>
+          <p>נמאס לי להסביר ל-Claude מי אני כל בוקר מחדש. אז כתבתי את זה פעם אחת, בתיקייה אחת. התיקון הקטן הזה הפך לערכת ההתקנה, ואחר כך לאתר הזה.</p>
+          <p>אני לא יודע הכול, ואגיד כשאני לא יודע. אם טעיתי במשהו, תגידו לי ואתקן.</p>
+          <a class="more" href="https://arisouss.github.io/blog/hi-im-ari/">לגרסה הארוכה (באנגלית) <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+      <aside class="quote reveal" aria-label="פתק מארי">
+        <p>אם אני יכול, גם אתם יכולים.</p>
+        <span class="by">ארי</span>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>מישהו גרם לעולם הזה להרגיש מזמין כשהייתי חדש. אני רוצה להעביר את זה הלאה.</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>אני משתף את הדברים האמיתיים שאני בונה לעבודה שלי.</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>כולנו חדשים בזה.</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Latest from the blog -->
+  <section aria-labelledby="blog-title" style="padding-block-start: 0">
+    <div class="wrap">
+      <div class="reveal">
+        <span class="eyebrow">מהבלוג</span>
+        <h2 id="blog-title">רשימות אחרונות</h2>
+      </div>
+      <div class="posts">
+        <a class="post reveal" href="https://arisouss.github.io/blog/what-good-looks-like/">
+          <div class="cover cover-1" aria-hidden="true"><span class="frame a"></span><span class="frame b"></span></div>
+          <div class="post-body">
+            <span class="post-date"><time datetime="2026-12-02">2 בדצמבר 2026 · באנגלית</time></span>
+            <h3>ה-AI לא עשה סרטון גרוע. פשוט לא הראיתי לו סרטון טוב.</h3>
+            <p>לכולם יש היום את אותו AI. הכישרון הוא לדעת איך נראה "טוב".</p>
+          </div>
+        </a>
+        <a class="post reveal" href="https://arisouss.github.io/blog/hi-im-ari/">
+          <div class="cover cover-2" aria-hidden="true"><span class="sun"></span><span class="hi">היי.</span></div>
+          <div class="post-body">
+            <span class="post-date"><time datetime="2026-11-30">30 בנובמבר 2026 · באנגלית</time></span>
+            <h3>היי, אני ארי. אני לומד את Claude בגלוי, ואפשר להעתיק את ההגדרות שלי.</h3>
+            <p>למה האתר הזה קיים, ומאיפה כדאי למתחילים להתחיל.</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title" style="padding-block-start: 0">
+    <div class="wrap faq-grid">
+      <div class="reveal">
+        <span class="eyebrow">שאלות טובות</span>
+        <h2 id="faq-title">מותר לשאול. <span class="soft">כולם שואלים.</span></h2>
+        <p class="lead">תשובות קצרות לשאלות שעולות ראשונות.</p>
+      </div>
+      <div class="faq reveal">
+        <details open><summary>מה זה Claude?<span class="pm" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><p class="a">Claude הוא AI שאפשר לדבר איתו, קצת כמו ChatGPT. כותבים לו במילים פשוטות, והוא עוזר לכתוב, לתכנן וללמוד. זה כל מה שצריך לדעת כדי להתחיל.</p></details>
+        <details><summary>זה באמת בחינם?<span class="pm" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><p class="a">כן. כל המדריכים כאן בחינם, בלי הרשמה. ל-Claude עצמו יש תוכנית חינמית. לעבודה עם הקבצים שלכם ועם Claude Code צריך מנוי Claude בתשלום, והעמוד אומר מתי.</p></details>
+        <details><summary>צריך לדעת לתכנת?<span class="pm" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><p class="a">לא. גם אני לא יודע. מעתיקים, מדביקים, וקוראים מה קרה.</p></details>
+        <details><summary>יש את זה בעברית?<span class="pm" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><p class="a">כן. ערכת ההתקנה והשיעורים שלה קיימים בעברית ובאנגלית. גם Claude עצמו קורא וכותב עברית. הבלוג בינתיים באנגלית.</p></details>
+        <details><summary>Mac או Windows?<span class="pm" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><p class="a">שניהם עובדים.</p></details>
+        <details><summary>האתר הזה של Anthropic?<span class="pm" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><p class="a">לא. Anthropic היא החברה שבנתה את Claude. זה האתר הפרטי שלי. אני פשוט משתמש ב-Claude הרבה.</p></details>
+        <details><summary>נתקעתי. מה עכשיו?<span class="pm" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary><p class="a">זה רגיל, וזה קורה גם לי. קחו הפסקה, נסו שוב, או <a href="mailto:itsarisouss@gmail.com">כתבו לי</a> ואעזור.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Say hi -->
+  <section id="hi" aria-labelledby="hi-title" style="padding-block-start: 0">
+    <div class="wrap">
+      <div class="sayhi reveal">
+        <span class="eyebrow">נשארים בקשר</span>
+        <h2 id="hi-title">תגידו שלום. <span class="soft">אני קורא.</span></h2>
+        <p>שאלה, רעיון, או משהו כאן שלא ברור? ספרו לי. ואם נתקעתם, זה רגיל.</p>
+        <div class="btns">
+          <a class="btn btn-main" href="mailto:itsarisouss@gmail.com">לשלוח לארי מייל
+            <span class="dot" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </a>
+          <a class="btn btn-soft" href="https://www.instagram.com/itsarisouss/">Instagram @itsarisouss</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <p>נבנה על ידי ארי, עם Claude. לא אתר של Anthropic.</p>
+    <div class="links">
+      <a href="https://arisouss.github.io/claude-setup-kit/he/Claude-Cowork-Setup.html">ערכת ההתקנה</a>
+      <a href="https://arisouss.github.io/blog/">בלוג</a>
+      <a href="https://www.instagram.com/itsarisouss/">אינסטגרם</a>
+      <a href="../" lang="en" hreflang="en">English</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.documentElement.classList.add('js');
+
+  // Mobile menu
+  var btn = document.querySelector('.menu-btn');
+  var panel = document.getElementById('menu');
+  btn.addEventListener('click', function () {
+    var open = panel.classList.toggle('open');
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    btn.textContent = open ? 'סגירה' : 'תפריט';
+  });
+
+  // Step rail: one step open at a time
+  var steps = document.querySelectorAll('#rail .step');
+  steps.forEach(function (step) {
+    step.querySelector('.step-btn').addEventListener('click', function () {
+      steps.forEach(function (s) {
+        var on = s === step;
+        s.classList.toggle('active', on);
+        s.querySelector('.step-btn').setAttribute('aria-expanded', on ? 'true' : 'false');
+      });
+    });
+  });
+
+  // Headline: words settle in one after the other
+  (function () {
+    var h = document.querySelector('.hero h1');
+    if (!h) return;
+    h.setAttribute('aria-label', h.textContent.replace(/\s+/g, ' ').trim());
+    var n = 0;
+    (function split(node) {
+      Array.prototype.slice.call(node.childNodes).forEach(function (c) {
+        if (c.nodeType === 3) {
+          var frag = document.createDocumentFragment();
+          c.textContent.split(/(\s+)/).forEach(function (part) {
+            if (!part) return;
+            if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(' ')); return; }
+            var sp = document.createElement('span');
+            sp.className = 'w'; sp.style.setProperty('--w', n++); sp.textContent = part;
+            frag.appendChild(sp);
+          });
+          node.replaceChild(frag, c);
+        } else if (c.nodeType === 1) { split(c); }
+      });
+    })(h);
+    requestAnimationFrame(function () { requestAnimationFrame(function () { h.classList.add('go'); }); });
+  })();
+
+  // Photo panel: the soft light follows the pointer a little (desktop only)
+  (function () {
+    var p = document.querySelector('.photo');
+    if (!p || !matchMedia('(hover: hover) and (pointer: fine)').matches || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    window.addEventListener('pointermove', function (e) {
+      p.style.setProperty('--mx', (e.clientX / innerWidth - .5) * 2);
+      p.style.setProperty('--my', (e.clientY / innerHeight - .5) * 2);
+    }, { passive: true });
+  })();
+
+  // Soft reveal on scroll
+  var items = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+      });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    items.forEach(function (el) { io.observe(el); });
+  } else {
+    items.forEach(function (el) { el.classList.add('in'); });
+  }
+</script>
+</body>
+</html>

@@ -11,72 +11,210 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" type="application/rss+xml" title="itsarisouss blog" href="https://arisouss.github.io/blog/feed.xml">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Hi, I'm Ari. I'm learning Claude in public, and you can copy my setup.", "description": "Who Ari is, why he started this site, and where a Claude beginner should start. The guides are free with no sign-up. Working with files and Claude Code needs a paid Claude plan.", "datePublished": "2026-11-30", "dateModified": "2026-11-30", "url": "https://arisouss.github.io/blog/hi-im-ari/", "mainEntityOfPage": "https://arisouss.github.io/blog/hi-im-ari/", "inLanguage": "en", "wordCount": 418, "image": "https://arisouss.github.io/assets/og.jpg", "author": {"@type": "Person", "name": "Ari", "alternateName": "itsarisouss", "url": "https://arisouss.github.io/"}, "publisher": {"@type": "Person", "name": "Ari", "alternateName": "itsarisouss", "url": "https://arisouss.github.io/"}, "isPartOf": {"@type": "Blog", "name": "itsarisouss blog", "url": "https://arisouss.github.io/blog/"}}</script>
-<meta name="theme-color" content="#f8e9da">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23e5262b'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#FAF7F0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%234F6B55'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,300&family=Figtree:wght@400;500;600&family=DM+Mono:wght@400;500&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
 <style>
-/* Same look as the Claude setup kit: warm paper, white cards, soft shadows.
-   Red is used twice only: one headline phrase and the one main button. */
-:root{--acc:#e5262b;--acc-ink:#b3151a;--wash:#f8e9da;--paper:#f4f1ea;--card:#fff;--bd:#e8e2d5;--ink:#2e2b25;--text:#4a463e;--mut:#8c8576;--soft:#f1ede4;
-  --lift:0 1px 2px rgba(40,30,10,.05),0 10px 24px rgba(40,30,10,.07);
-  --lift2:0 2px 4px rgba(40,30,10,.05),0 28px 64px rgba(40,30,10,.13);
-  --font:"Segoe UI",-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
-*{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%}
-body{margin:0;color:var(--text);font:18px/1.6 var(--font);-webkit-font-smoothing:antialiased;background-color:var(--paper);
-  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .32  0 0 0 0 .27  0 0 0 0 .2  0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),linear-gradient(180deg,var(--wash) 0,var(--paper) 100%);
-  background-repeat:repeat,no-repeat;background-size:180px 180px,100% 640px}
-a{color:inherit}
-h1,h2,h3{color:var(--ink);margin:0;letter-spacing:-.02em}
-p{margin:0}
-.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
-:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:8px}
+  :root {
+    --cream: #FAF7F0;
+    --cream-2: #F3EEE3;
+    --paper: #FFFDF8;
+    --sage: #7E9C82;
+    --sage-mid: #5F7D64;
+    --sage-deep: #4F6B55;
+    --sage-ink: #3F5845;
+    --sage-tint: #E7EEE3;
+    --sage-mist: #D5E0D2;
+    --ink: #2B2722;
+    --ink-soft: #615A50;
+    --line: #E3DDD0;
+    --radius: 24px;
+    --serif: "Fraunces", Georgia, "Times New Roman", serif;
+    --sans: "Figtree", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --mono: "DM Mono", ui-monospace, Menlo, monospace;
+    --gutter: 16px;
+    --ease: cubic-bezier(.22,.61,.36,1);
+  }
+  @media (min-width: 720px) { :root { --gutter: 32px; } }
 
-/* top bar */
-.bar{display:flex;align-items:center;justify-content:space-between;padding:16px 0 0}
-.brand{font-weight:800;font-size:1rem;color:var(--ink);text-decoration:none;padding:8px 0}
-.bar .ig{font-weight:600;font-size:.9rem;color:var(--ink);text-decoration:none;border:1px solid #cfc8b8;border-radius:999px;padding:8px 16px;background:rgba(255,255,255,.6)}
-.bar .ig:hover{background:#fff}
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--cream);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-size: 17px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  img, svg { display: block; max-width: 100%; }
+  a { color: inherit; }
+  :focus-visible { outline: 2px solid var(--sage-deep); outline-offset: 3px; border-radius: 8px; }
 
+  .wrap { max-width: 1120px; margin-inline: auto; padding-inline: var(--gutter); }
 
-.bar nav{display:flex;gap:8px;align-items:center}
-.bar .nl{font-weight:600;font-size:.9rem;color:var(--ink);text-decoration:none;padding:8px 10px}
-.bar .nl:hover{text-decoration:underline}
-.post{max-width:680px;margin:0 auto;padding:44px 0 0}
-.kicker{font:700 .74rem var(--font);letter-spacing:.16em;text-transform:uppercase;color:var(--mut);margin-bottom:14px}
-.post h1{font-size:clamp(1.9rem,6.4vw,2.7rem);line-height:1.12;font-weight:800;letter-spacing:-.03em}
-.post .by{color:var(--mut);font-size:.92rem;margin:16px 0 30px}
-.post h2{font-size:1.38rem;font-weight:800;margin:38px 0 10px}
-.post p{margin:0 0 16px}
-.post ul{margin:0 0 16px;padding-left:1.2em}
-.post li{margin:0 0 8px}
-.post a{color:var(--ink);text-decoration:underline;text-decoration-color:#cfc8b8;text-underline-offset:3px}
-.post a:hover{text-decoration-color:var(--ink)}
-.next{display:block;background:var(--card);border:1px solid var(--bd);border-radius:20px;padding:24px;margin:40px 0 0;box-shadow:var(--lift);text-decoration:none}
-.next b{display:block;color:var(--ink);font-size:1.2rem}
-.next span{display:block;margin-top:4px}
-.btn{display:inline-flex;align-items:center;gap:10px;font:700 1rem var(--font);color:#fff!important;text-decoration:none!important;background:var(--acc);
-  box-shadow:0 3px 0 var(--acc-ink);border-radius:14px;padding:13px 22px;margin-top:16px}
-.btn:hover{background:var(--acc-ink)}
-.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 18px;background:var(--card);border:1px solid var(--bd);border-left:5px solid var(--acc);border-radius:16px;padding:16px 20px;margin:0 0 26px}
-.top b{display:block;color:var(--ink);font-size:1.08rem}
-.top span{display:block;font-size:.95rem}
-.top .btn{margin-top:6px;padding:10px 18px;font-size:.95rem}
-.hero-img{display:block;width:100%;height:auto;border-radius:18px;margin:0 0 30px;border:1px solid var(--bd)}
-.list{max-width:680px;margin:0 auto;padding:44px 0 0}
-.list h1{font-size:clamp(2rem,7vw,2.9rem);line-height:1.08;font-weight:800;letter-spacing:-.03em}
-.list .lede{font-size:1.1rem;margin:14px 0 30px}
-.item{display:block;background:var(--card);border:1px solid var(--bd);border-radius:20px;padding:24px;margin:0 0 16px;box-shadow:var(--lift);text-decoration:none}
-.item:hover{box-shadow:var(--lift2)}
-.item time{font:700 .7rem var(--font);letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
-.item h2{font-size:1.3rem;line-height:1.25;font-weight:800;margin:4px 0 6px}
-footer{margin:64px 0 0;padding:26px 0 44px;border-top:1px solid var(--bd);font-size:.88rem;color:var(--mut)}
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-family: var(--mono); font-size: 13px; letter-spacing: .04em;
+    color: var(--sage-ink); text-transform: lowercase;
+  }
+  .eyebrow::before {
+    content: ""; inline-size: 7px; block-size: 7px; border-radius: 50%;
+    background: var(--sage);
+  }
+
+  h1, h2, h3 { font-family: var(--serif); font-weight: 300; letter-spacing: -0.03em; margin: 0; color: var(--ink); }
+  h2 { font-size: clamp(30px, 4.2vw, 44px); line-height: 1.12; margin-block: 12px 14px; }
+  h2 .soft, h1 .soft { color: var(--sage-mid); font-style: italic; }
+  p { margin: 0; }
+  .lead { color: var(--ink-soft); font-size: 18px; max-inline-size: 36em; }
+
+  /* ---------- Header ---------- */
+  header.site {
+    position: sticky; inset-block-start: 0; z-index: 20;
+    background: rgba(250, 247, 240, .82);
+    -webkit-backdrop-filter: blur(14px) saturate(1.3);
+    backdrop-filter: blur(14px) saturate(1.3);
+    border-block-end: 1px solid rgba(227, 221, 208, .7);
+  }
+  .bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-block-size: 68px; }
+  .logo {
+    font-family: var(--serif); font-size: 22px; font-weight: 400; letter-spacing: -0.02em;
+    text-decoration: none; display: inline-flex; align-items: center; gap: 10px;
+    min-block-size: 44px; white-space: nowrap;
+  }
+  @media (max-width: 420px) { .logo { font-size: 19px; gap: 8px; } .logo-mark { inline-size: 24px; block-size: 24px; } .lang a { min-inline-size: 40px; } }
+  .logo-mark {
+    inline-size: 28px; block-size: 28px; border-radius: 50%;
+    background: radial-gradient(circle at 35% 35%, #A9C0A8, var(--sage-deep));
+    box-shadow: inset 0 0 0 1px rgba(255,255,255,.4);
+  }
+  .pill-nav {
+    display: none; align-items: center; gap: 2px; padding: 5px;
+    border: 1px solid var(--line); border-radius: 999px;
+    background: rgba(255, 253, 248, .7);
+    -webkit-backdrop-filter: blur(18px) saturate(1.4);
+    backdrop-filter: blur(18px) saturate(1.4);
+  }
+  .pill-nav a {
+    text-decoration: none; font-size: 15px; font-weight: 500; color: var(--ink);
+    padding-block: 9px; padding-inline: 16px; border-radius: 999px;
+    min-block-size: 44px; display: inline-flex; align-items: center; gap: 8px;
+    transition: background .3s var(--ease);
+  }
+  .pill-nav a:hover { background: var(--sage-tint); }
+  .pill-nav a.here { background: var(--sage-tint); color: var(--sage-ink); }
+  .tag-new {
+    font-family: var(--mono); font-size: 11px; padding: 1px 7px; border-radius: 999px;
+    background: var(--sage-deep); color: var(--cream);
+  }
+  .bar-end { display: flex; align-items: center; gap: 6px; }
+  .lang {
+    font-family: var(--mono); font-size: 13px; color: var(--ink-soft);
+    display: inline-flex; align-items: center; gap: 4px;
+  }
+  .lang a { text-decoration: none; min-block-size: 44px; min-inline-size: 44px; display: inline-flex; align-items: center; justify-content: center; border-radius: 10px; }
+  .lang a[aria-current] { color: var(--sage-ink); font-weight: 500; }
+  .lang a:hover { background: var(--sage-tint); }
+  .lang .he { font-family: var(--sans); font-size: 15px; }
+
+  .menu-btn {
+    min-block-size: 44px; min-inline-size: 44px; padding-inline: 14px;
+    border: 1px solid var(--line); background: var(--paper); color: var(--ink);
+    border-radius: 999px; font: 500 15px var(--sans); cursor: pointer;
+  }
+  .menu-panel { display: none; padding-block: 4px 16px; }
+  .menu-panel.open { display: block; }
+  .menu-panel a {
+    display: flex; align-items: center; justify-content: space-between;
+    min-block-size: 52px; padding-inline: 16px; text-decoration: none; font-weight: 500;
+    border-radius: 16px;
+  }
+  .menu-panel a:hover { background: var(--sage-tint); }
+
+  @media (min-width: 860px) {
+    .pill-nav { display: inline-flex; }
+    .menu-btn, .menu-panel, .menu-panel.open { display: none; }
+  }
+
+  
+  footer { margin-block-start: 88px; border-block-start: 1px solid var(--line); color: var(--ink-soft); font-size: 15px; }
+  .foot { display: flex; flex-wrap: wrap; gap: 10px 24px; align-items: center; justify-content: space-between; padding-block: 28px 44px; }
+  .foot .links { display: flex; flex-wrap: wrap; gap: 4px 20px; align-items: center; }
+  .foot a { min-block-size: 44px; display: inline-flex; align-items: center; text-underline-offset: 3px; }
+  main { display: block; }
+  .kicker { display: inline-flex; align-items: center; gap: 8px; font-family: var(--mono); font-size: 13px; letter-spacing: .04em; color: var(--sage-ink); text-transform: lowercase; margin-block-end: 14px; }
+  .kicker::before { content: ""; inline-size: 7px; block-size: 7px; border-radius: 50%; background: var(--sage); }
+  .btn { display: inline-flex; align-items: center; gap: 10px; min-block-size: 52px; padding-inline: 26px; border-radius: 999px;
+    background: var(--sage-deep); color: var(--cream) !important; text-decoration: none !important; font: 600 16px var(--sans);
+    transition: background .35s var(--ease); }
+  .btn:hover { background: var(--sage-ink); }
+  .btn svg { transition: transform .4s var(--ease); }
+  .btn:hover svg { transform: translateX(3px); }
+  strong, b { font-weight: 600; }
+  body { background-image: radial-gradient(52% 460px at 88% 0, rgba(126,156,130,.17), transparent 70%), radial-gradient(46% 420px at 0 140px, rgba(214,200,168,.24), transparent 70%); background-repeat: no-repeat; }
+
+  .post, .list { max-inline-size: 700px; margin-inline: auto; padding-block-start: 56px; }
+  .post h1 { font-size: clamp(34px, 5.4vw, 52px); line-height: 1.08; }
+  .post .by { font-family: var(--mono); font-size: 13px; color: var(--ink-soft); margin-block: 18px 30px; }
+  .post > p, .post > ul { font-size: 18.5px; line-height: 1.72; color: #3F3A32; }
+  .post > p { margin-block: 0 18px; }
+  .post > p.kicker { font-size: 13px; line-height: 1.4; margin-block: 0 14px; color: var(--sage-ink); }
+  .post h2 { font-size: clamp(25px, 3.4vw, 31px); font-weight: 400; letter-spacing: -.02em; line-height: 1.2; margin-block: 44px 12px; }
+  .post ul { margin-block: 0 18px; padding-inline-start: 1.2em; }
+  .post li { margin-block-end: 8px; }
+  .post li::marker { color: var(--sage); }
+  .post a { color: var(--sage-ink); text-decoration: underline; text-decoration-color: var(--sage); text-underline-offset: 3px; }
+  .post a:hover { text-decoration-color: var(--sage-ink); }
+  .top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 18px;
+    background: var(--sage-tint); border: 1px solid var(--sage-mist); border-radius: 20px; padding: 18px 22px; margin-block-end: 28px; }
+  .top b { display: block; font-family: var(--serif); font-weight: 400; font-size: 20px; letter-spacing: -.01em; color: var(--ink); }
+  .top span { display: block; font-size: 15.5px; color: var(--ink-soft); }
+  .top .btn { min-block-size: 46px; padding-inline: 20px; font-size: 15px; }
+  .hero-img { display: block; inline-size: 100%; block-size: auto; border-radius: var(--radius); border: 1px solid var(--line); margin-block-end: 32px; }
+  .next { display: block; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px;
+    margin-block-start: 48px; box-shadow: 0 1px 2px rgba(43,39,34,.04), 0 14px 32px rgba(43,39,34,.06); }
+  .next b { display: block; font-family: var(--serif); font-weight: 400; font-size: 25px; letter-spacing: -.02em; color: var(--ink); }
+  .next span { display: block; margin-block: 6px 18px; color: var(--ink-soft); }
+  .list h1 { font-size: clamp(36px, 6vw, 56px); line-height: 1.06; }
+  .list .lede { color: var(--ink-soft); font-size: 19px; margin-block: 14px 34px; }
+  .item { display: block; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px 28px; margin-block-end: 16px;
+    text-decoration: none; box-shadow: 0 1px 2px rgba(43,39,34,.04), 0 14px 32px rgba(43,39,34,.05);
+    transition: border-color .35s var(--ease), transform .35s var(--ease); }
+  .item:hover { border-color: var(--sage); transform: translateY(-2px); }
+  .item time { font-family: var(--mono); font-size: 13px; color: var(--sage-ink); }
+  .item h2 { font-size: clamp(22px, 3vw, 27px); font-weight: 400; letter-spacing: -.02em; line-height: 1.22; margin-block: 8px 8px; }
+  .item p { color: var(--ink-soft); }
 </style></head>
 <body>
+<header class="site">
+  <div class="wrap">
+    <div class="bar">
+      <a class="logo" href="https://arisouss.github.io/" aria-label="Ari Soussan, home"><span class="logo-mark" aria-hidden="true"></span>Ari Soussan</a>
+      <nav class="pill-nav" aria-label="Main">
+        <a href="https://arisouss.github.io/claude-setup-kit/">Setup Kit</a>
+        <a href="https://arisouss.github.io/claude-setup-kit/AI-Bootcamp.html">Lessons</a>
+        <a class="here" href="https://arisouss.github.io/blog/">Blog</a>
+        <a href="https://arisouss.github.io/reel-kit/">Reel kit <span class="tag-new">New</span></a>
+      </nav>
+      <div class="bar-end">
+        <span class="lang"><a href="https://arisouss.github.io/" lang="en" hreflang="en">EN</a><span aria-hidden="true">|</span><a class="he" href="https://arisouss.github.io/he/" lang="he" hreflang="he">עברית</a></span>
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      </div>
+    </div>
+    <div class="menu-panel" id="menu">
+      <a href="https://arisouss.github.io/claude-setup-kit/">Setup Kit <span aria-hidden="true">&rarr;</span></a>
+      <a href="https://arisouss.github.io/claude-setup-kit/AI-Bootcamp.html">Lessons <span aria-hidden="true">&rarr;</span></a>
+      <a href="https://arisouss.github.io/blog/">Blog <span aria-hidden="true">&rarr;</span></a>
+      <a href="https://arisouss.github.io/reel-kit/">Reel kit <span class="tag-new">New</span></a>
+    </div>
+  </div>
+</header>
 <div class="wrap">
-  <header class="bar">
-    <a class="brand" href="https://arisouss.github.io/">itsarisouss</a>
-    <nav><a class="nl" href="https://arisouss.github.io/blog/">Blog</a><a class="nl" href="https://arisouss.github.io/claude-setup-kit/">Setup kit</a><a class="ig" href="https://www.instagram.com/itsarisouss/" target="_blank" rel="noopener">Instagram</a></nav>
-  </header>
   <main>
     <article class="post">
       <p class="kicker">Blog</p>
@@ -102,6 +240,19 @@ footer{margin:64px 0 0;padding:26px 0 44px;border-top:1px solid var(--bd);font-s
         <a class="btn" href="https://arisouss.github.io/claude-setup-kit/">Open the Claude setup kit</a></div>
     </article>
   </main>
-  <footer>Made by Ari, with Claude. This is my own site. It is not made by Anthropic.</footer>
-</div>
+  </div>
+<footer>
+  <div class="wrap foot">
+    <p>Made by Ari, with Claude. Not made by Anthropic.</p>
+    <div class="links">
+      <a href="https://arisouss.github.io/claude-setup-kit/">Setup Kit</a>
+      <a href="https://arisouss.github.io/blog/">Blog</a>
+      <a href="https://www.instagram.com/itsarisouss/">Instagram</a>
+      <a href="https://arisouss.github.io/he/" lang="he" hreflang="he">עברית</a>
+    </div>
+  </div>
+</footer>
+<script>/* phone menu */
+(function(){var b=document.querySelector('.menu-btn'),p=document.getElementById('menu');if(!b||!p)return;
+  b.addEventListener('click',function(){var o=p.classList.toggle('open');b.setAttribute('aria-expanded',o?'true':'false');b.textContent=o?'Close':'Menu'})})();</script>
 </body></html>

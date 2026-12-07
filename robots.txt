@@ -2,7 +2,7 @@
 User-agent: *
 Allow: /
 
-# AI tools, named one by one, so there is no doubt: all of them may read everything.
+# AI crawlers explicitly allowed
 User-agent: Google-Extended
 User-agent: GPTBot
 User-agent: OAI-SearchBot
@@ -16,4 +16,4 @@ User-agent: Bingbot
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://arisouss.github.io/sitemap.xml
+Sitemap: https://arielsoussan.com/sitemap.xml

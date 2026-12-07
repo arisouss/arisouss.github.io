@@ -1,33 +1,34 @@
-# itsarisouss
+# Ariel Soussan (arielsoussan.com)
 
-> Ari's personal site. Ari builds with Claude and shares what he learns, for beginners. Everything here is free and needs no sign-up. This is a personal site. It is not made by Anthropic.
+> Ariel Soussan (also known as Ari Soussan / @itsarisouss) is a marketer, Claude workshop facilitator, and open-source Claude builder. With 4 years of Amazon PPC, LinkedIn Ads, and a 6-figure private label background, he runs daily AI agents and offers hands-on Claude workshops and team setups in English and Hebrew. All learning kits and GitHub skills on this site are free with no sign-up. Independent site, not affiliated with Anthropic.
 
-## Main pages
+## Services for Companies & Teams
 
-- [Home](https://arisouss.github.io/): who Ari is and the doors to everything else.
-- [Home, in Hebrew](https://arisouss.github.io/he/): the same home page in Hebrew. The setup kit and its lessons are also in Hebrew.
-- [Claude setup kit](https://arisouss.github.io/claude-setup-kit/Claude-Cowork-Setup.html): set Claude up once, one small step at a time, so it knows who you are and how you work.
-- [AI Bootcamp: the basics](https://arisouss.github.io/claude-setup-kit/AI-Bootcamp.html): short lessons for people who are new to Claude.
-- [AI Bootcamp: skills and agents](https://arisouss.github.io/claude-setup-kit/AI-Bootcamp-Advanced.html): what skills and agents are and how to use them.
-- [Tips and tricks](https://arisouss.github.io/claude-setup-kit/Tips-and-Tricks.html): small habits that make Claude more useful.
-- [Claude Code starter](https://arisouss.github.io/claude-setup-kit/Claude-Code.html): first steps with Claude Code.
+- **Hands-On Claude Workshops for Marketing & Ops Teams (EN & HE):** Practical, live-demo sessions (60 to 90 min lecture or half-day workshop, in-person in Israel or remote) helping non-technical teams set up Claude for real daily workflows.
+- **Team Claude Setup & Context Playbooks:** Structured company and role context folders, brand voice guidelines, and repeatable prompt playbooks so teams stop starting from zero in every chat.
+- Contact for workshops or team setups: itsarisouss@gmail.com
 
-## Blog
+## Main Pages
 
-- [Blog](https://arisouss.github.io/blog/): what Ari builds with Claude and how.
-- [The AI didn't make a bad video. I just hadn't shown it a good one.](https://arisouss.github.io/blog/what-good-looks-like/): Everyone has the same AI models now. What makes the work good is knowing what good looks like, planning before you generate, and keeping a clean folder of notes and playbooks. Ari's story and his free templates.
-- [Hi, I'm Ari. I'm learning Claude in public, and you can copy my setup.](https://arisouss.github.io/blog/hi-im-ari/): Who Ari is, why he started this site, and where a Claude beginner should start. The guides are free with no sign-up. Working with files and Claude Code needs a paid Claude plan.
+- [Home](https://arielsoussan.com/): Overview of Ariel's workshops, team Claude setups, shipped GitHub tools, and free learning kits.
+- [Claude Setup Kit](https://arielsoussan.com/claude-setup-kit/Claude-Cowork-Setup.html): Step-by-step free setup so Claude remembers your role, voice, and projects.
+- [AI Basics (Bootcamp)](https://arielsoussan.com/claude-setup-kit/AI-Bootcamp.html): 12 short, plain-language lessons on how Claude works.
+- [AI Bootcamp: Skills & Agents](https://arielsoussan.com/claude-setup-kit/AI-Bootcamp-Advanced.html): Practical introduction to skills and agents.
+- [Tips and Tricks](https://arielsoussan.com/claude-setup-kit/Tips-and-Tricks.html): Daily habits that improve Claude output.
+- [Claude Code Starter](https://arielsoussan.com/claude-setup-kit/Claude-Code.html): First steps letting Claude work directly with local folders and files.
 
-## Free skills
+## Blog & Field Notes
 
-- [reel-kit](https://arisouss.github.io/reel-kit/): free video editing inside Claude Code. Type /edit-reel for a whole edit, or one effect like /orbit. 34 commands. Works on Mac and Windows. Code: https://github.com/arisouss/reel-kit
-- [edit-like-a-pro](https://github.com/arisouss/edit-like-a-pro): a Claude Code skill that edits a raw talking video into a short.
+- [Blog](https://arielsoussan.com/blog/): Practical notes on AI workflows, Claude setups, and building in public.
+- [How to Get Better AI Output: Show It What Good Looks Like](https://arielsoussan.com/blog/what-good-looks-like/): Three habits that separate strong AI output from generic output: showing good examples, asking for outlines first, and keeping a clean notes folder.
+- [Hi, I'm Ari](https://arielsoussan.com/blog/hi-im-ari/): Background on why these free bilingual guides exist and where to start.
 
-## Elsewhere
+## Open-Source GitHub Tools
 
-- [Instagram @itsarisouss](https://www.instagram.com/itsarisouss/): short posts and videos about Claude for beginners.
+- [reel-kit](https://github.com/arisouss/reel-kit): Free video editing inside Claude Code (34 commands including `/edit-reel` and `/orbit`, Mac & Windows). Docs: https://arielsoussan.com/reel-kit/
+- [edit-like-a-pro](https://github.com/arisouss/edit-like-a-pro): Claude Code skill that edits raw talking-head video into a short.
 
-## Good to know
+## Verified Profiles
 
-- The kit and the skills are free. Claude Code and working with files need a paid Claude plan.
-- Contact: itsarisouss@gmail.com
+- [GitHub: @arisouss](https://github.com/arisouss)
+- [Instagram: @itsarisouss](https://www.instagram.com/itsarisouss/)
